@@ -176,12 +176,14 @@ export const Navbar: React.FC = () => {
     if (sectionId === 'resources') {
       return (
         baseCurrentPath.startsWith('/projects') ||
-        baseCurrentPath.startsWith('/insights') ||
         baseCurrentPath.startsWith('/gitex-2026')
       );
     }
     return baseCurrentPath === landingPath;
   };
+
+  const isInsightsActive =
+    baseCurrentPath === '/insights' || baseCurrentPath.startsWith('/insights/');
 
   return (
     <header
@@ -204,8 +206,8 @@ export const Navbar: React.FC = () => {
           <AltaLogo variant="dark" compact />
         </a>
 
-        {/* Desktop 6-section mega menu triggers */}
-        <nav className="hidden lg:flex items-center gap-4 xl:gap-6" aria-label="Main navigation">
+        {/* Desktop navigation */}
+        <nav className="hidden lg:flex items-center gap-3.5 xl:gap-5" aria-label="Main navigation">
           {MEGA_MENU_SECTIONS.map((section) => {
             const isOpen = openMenuId === section.id;
             const isActive = isSectionActive(section.id, section.landingPath);
@@ -242,6 +244,25 @@ export const Navbar: React.FC = () => {
               </div>
             );
           })}
+
+          <a
+            href="/insights"
+            onClick={(e) => {
+              e.preventDefault();
+              handleNav('/insights');
+            }}
+            onMouseEnter={() => {
+              clearCloseTimer();
+              setOpenMenuId(null);
+            }}
+            className={`inline-flex items-center py-2 text-[13px] xl:text-sm font-medium whitespace-nowrap shrink-0 border-b-2 transition-colors duration-150 ${
+              isInsightsActive
+                ? 'text-[#0773B4] border-[#0773B4]'
+                : 'text-[#243746] border-transparent hover:text-[#0773B4] hover:border-[#91C85A]'
+            }`}
+          >
+            Insights &amp; News
+          </a>
         </nav>
 
         {/* Mobile Menu Trigger (only shown below lg) */}
@@ -278,6 +299,7 @@ export const Navbar: React.FC = () => {
           onToggleSection={(id) => setMobileExpandedId((prev) => (prev === id ? null : id))}
           onCardActivate={handleCardActivate}
           onPromoActivate={handlePromoActivate}
+          onNavigateLanding={handleNav}
         />
       )}
     </header>

@@ -191,6 +191,7 @@ interface MobileMegaAccordionProps {
   onToggleSection: (id: string) => void;
   onCardActivate: (card: MegaMenuCardItem) => void;
   onPromoActivate: (promo: MegaMenuPromoPanel) => void;
+  onNavigateLanding: (path: string) => void;
 }
 
 export const MobileMegaAccordion: React.FC<MobileMegaAccordionProps> = ({
@@ -199,6 +200,7 @@ export const MobileMegaAccordion: React.FC<MobileMegaAccordionProps> = ({
   onToggleSection,
   onCardActivate,
   onPromoActivate,
+  onNavigateLanding,
 }) => {
   return (
     <div className="lg:hidden border-t border-[#DCE7EF] bg-[#F4F9FC] max-h-[calc(100vh-72px)] overflow-y-auto">
@@ -241,6 +243,20 @@ export const MobileMegaAccordion: React.FC<MobileMegaAccordionProps> = ({
             </div>
           );
         })}
+
+        <div className="py-1">
+          <a
+            href="/insights"
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigateLanding('/insights');
+            }}
+            className="w-full min-h-[48px] px-2 py-3 flex items-center justify-between text-left text-sm font-semibold text-[#0773B4] hover:text-[#05649D] transition-colors"
+          >
+            <span>Insights &amp; News</span>
+            <ArrowRight className="w-4 h-4 text-[#0773B4]" aria-hidden="true" />
+          </a>
+        </div>
       </div>
     </div>
   );
