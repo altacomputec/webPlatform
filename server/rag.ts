@@ -76,11 +76,15 @@ function createInitialDb(): RagDatabase {
 }
 
 function persistKb(db: RagDatabase): void {
-  if (!fs.existsSync(DATA_DIR)) {
-    fs.mkdirSync(DATA_DIR, { recursive: true });
-  }
-  fs.writeFileSync(KB_FILE, JSON.stringify(db, null, 2), 'utf-8');
   cachedKb = db;
+  try {
+    if (!fs.existsSync(DATA_DIR)) {
+      fs.mkdirSync(DATA_DIR, { recursive: true });
+    }
+    fs.writeFileSync(KB_FILE, JSON.stringify(db, null, 2), 'utf-8');
+  } catch {
+    // Keep cachedKb in memory when live filesystem is read-only
+  }
 }
 
 function makeChunk(params: {
@@ -434,20 +438,20 @@ function buildAuthoritativeSiteAndPdfChunks(nowIso: string): RagChunk[] {
 
 function loadKb(): RagDatabase {
   if (cachedKb) return cachedKb;
-  if (!fs.existsSync(DATA_DIR)) {
-    fs.mkdirSync(DATA_DIR, { recursive: true });
-  }
-  if (fs.existsSync(KB_FILE)) {
-    try {
+  try {
+    if (!fs.existsSync(DATA_DIR)) {
+      fs.mkdirSync(DATA_DIR, { recursive: true });
+    }
+    if (fs.existsSync(KB_FILE)) {
       const raw = fs.readFileSync(KB_FILE, 'utf-8');
       const parsed = JSON.parse(raw) as RagDatabase;
       if (parsed && Array.isArray(parsed.chunks)) {
         cachedKb = parsed;
         return parsed;
       }
-    } catch {
-      // Rebuild clean store below
     }
+  } catch {
+    // Rebuild clean in-memory store below
   }
   const db = createInitialDb();
   const seedChunks = buildAuthoritativeSiteAndPdfChunks(new Date().toISOString());
@@ -1355,6 +1359,40 @@ export async function streamAskAiAnswer(params: {
   });
 
   return { answer: fullAnswer, latencyMs, confidence, sources };
+}
+
+/**
+ * Non-streaming single-turn generation for JSON fallback / strict reverse proxies.
+ */
+export async function generateAskAiAnswer(params: {
+  question: string;
+  conversationId?: string;
+  history?: { role: 'user' | 'assistant'; text: string }[];
+}): Promise<{
+  answer: string;
+  latencyMs: number;
+  confidence: 'high' | 'medium' | 'none';
+  sources: AskAiSourceCitation[];
+  leadIntentDetected: boolean;
+}> {
+  const cleanQuestion = params.question.trim().slice(0, 1200);
+  const history = (params.history || []).slice(-8);
+  const leadIntentDetected = detectLeadIntent(cleanQuestion);
+  const out = await generateAskAiOnce(cleanQuestion, history);
+
+  recordQueryAnalytics({
+    conversationId: params.conversationId,
+    question: cleanQuestion,
+    confidence: out.confidence,
+    latencyMs: out.latencyMs,
+    sourcesCount: out.sources.length,
+    leadIntent: leadIntentDetected,
+  });
+
+  return {
+    ...out,
+    leadIntentDetected,
+  };
 }
 
 /**

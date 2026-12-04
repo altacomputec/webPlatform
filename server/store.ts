@@ -18,46 +18,65 @@ import type {
 
 const DATA_DIR = path.resolve(process.cwd(), 'data');
 const DB_PATH = path.join(DATA_DIR, 'alta-cms.json');
+let cachedDb: SiteDatabase | null = null;
 
 function ensureDb(): SiteDatabase {
-  if (!fs.existsSync(DATA_DIR)) {
-    fs.mkdirSync(DATA_DIR, { recursive: true });
-  }
-  if (!fs.existsSync(DB_PATH)) {
-    const initial = structuredClone(ALTA_SEED_DATA);
-    fs.writeFileSync(DB_PATH, JSON.stringify(initial, null, 2), 'utf-8');
-    return initial;
-  }
-  const raw = fs.readFileSync(DB_PATH, 'utf-8');
-  const parsed = JSON.parse(raw) as SiteDatabase;
-  let updated = false;
-  for (const seedInd of ALTA_SEED_DATA.industries) {
-    if (!parsed.industries.some((i) => i.slug === seedInd.slug)) {
-      parsed.industries.push(structuredClone(seedInd));
+  if (cachedDb) return cachedDb;
+  try {
+    if (!fs.existsSync(DATA_DIR)) {
+      fs.mkdirSync(DATA_DIR, { recursive: true });
+    }
+    if (!fs.existsSync(DB_PATH)) {
+      const initial = structuredClone(ALTA_SEED_DATA);
+      cachedDb = initial;
+      try {
+        fs.writeFileSync(DB_PATH, JSON.stringify(initial, null, 2), 'utf-8');
+      } catch {
+        // Keep in-memory copy when filesystem is read-only
+      }
+      return initial;
+    }
+    const raw = fs.readFileSync(DB_PATH, 'utf-8');
+    const parsed = JSON.parse(raw) as SiteDatabase;
+    let updated = false;
+    for (const seedInd of ALTA_SEED_DATA.industries) {
+      if (!parsed.industries.some((i) => i.slug === seedInd.slug)) {
+        parsed.industries.push(structuredClone(seedInd));
+        updated = true;
+      }
+    }
+    const projStat = parsed.stats.find((s) => s.id === 'stat-projects');
+    if (projStat && projStat.value === '640+') {
+      projStat.value = '1,350';
+      projStat.label = 'Projects Delivered';
+      projStat.footnote = 'Published in ALTA Computec Digital Profile v2.0 (GITEX Dubai 2026)';
+      projStat.lastVerified = '2026-12-03';
       updated = true;
     }
+    cachedDb = parsed;
+    if (updated) {
+      saveDb(parsed);
+    }
+    return parsed;
+  } catch {
+    const fallback = structuredClone(ALTA_SEED_DATA);
+    cachedDb = fallback;
+    return fallback;
   }
-  const projStat = parsed.stats.find((s) => s.id === 'stat-projects');
-  if (projStat && projStat.value === '640+') {
-    projStat.value = '1,350';
-    projStat.label = 'Projects Delivered';
-    projStat.footnote = 'Published in ALTA Computec Digital Profile v2.0 (GITEX Dubai 2026)';
-    projStat.lastVerified = '2026-12-03';
-    updated = true;
-  }
-  if (updated) {
-    saveDb(parsed);
-  }
-  return parsed;
 }
 
 function saveDb(db: SiteDatabase): void {
-  if (!fs.existsSync(DATA_DIR)) {
-    fs.mkdirSync(DATA_DIR, { recursive: true });
+  cachedDb = db;
+  try {
+    if (!fs.existsSync(DATA_DIR)) {
+      fs.mkdirSync(DATA_DIR, { recursive: true });
+    }
+    const tmpPath = `${DB_PATH}.tmp`;
+    fs.writeFileSync(tmpPath, JSON.stringify(db, null, 2), 'utf-8');
+    fs.renameSync(tmpPath, DB_PATH);
+  } catch {
+    // Preserve in-memory state if live filesystem is read-only
   }
-  const tmpPath = `${DB_PATH}.tmp`;
-  fs.writeFileSync(tmpPath, JSON.stringify(db, null, 2), 'utf-8');
-  fs.renameSync(tmpPath, DB_PATH);
 }
 
 function appendAudit(db: SiteDatabase, actorRole: CmsRole, action: string, target: string): void {

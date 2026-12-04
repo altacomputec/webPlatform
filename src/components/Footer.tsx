@@ -51,11 +51,6 @@ export const Footer: React.FC = () => {
                 </a>
               </li>
               <li>
-                <a href="/brand-system" onClick={handleLink('/brand-system')} className="hover:text-white transition-colors">
-                  Brand &amp; Design System
-                </a>
-              </li>
-              <li>
                 <a href="/partners" onClick={handleLink('/partners')} className="hover:text-white transition-colors">
                   Technology Partners
                 </a>
@@ -171,20 +166,6 @@ export const Footer: React.FC = () => {
                   className="hover:text-white transition-colors"
                 >
                   Industries Served
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/architecture"
-                  onClick={handleLink('/architecture')}
-                  className="hover:text-white transition-colors"
-                >
-                  Platform Architecture &amp; Migration
-                </a>
-              </li>
-              <li>
-                <a href="/admin" onClick={handleLink('/admin')} className="hover:text-white transition-colors">
-                  CMS &amp; Lead Management Portal
                 </a>
               </li>
             </ul>

@@ -726,14 +726,47 @@
       "smoke-1",
       "smoke-2"
     ],
-    "totalQueries": 2,
+    "totalQueries": 5,
     "unansweredQueries": 0,
     "totalSourceClicks": 0,
-    "totalLatencyMs": 18562,
+    "totalLatencyMs": 44411,
     "topicCounts": {
-      "General / Uncategorized": 2
+      "General / Uncategorized": 5
     },
     "recentLogs": [
+      {
+        "id": "q-1796421177973-yjtk",
+        "question": "When was ALTA Computec established?",
+        "topic": "General / Uncategorized",
+        "confidence": "high",
+        "latencyMs": 10211,
+        "sourceClicks": 0,
+        "sourcesReturned": 4,
+        "leadIntentDetected": false,
+        "timestamp": "2026-12-04T21:52:57.973Z"
+      },
+      {
+        "id": "q-1796421058462-q25d",
+        "question": "What solutions does ALTA Computec offer?",
+        "topic": "General / Uncategorized",
+        "confidence": "high",
+        "latencyMs": 10546,
+        "sourceClicks": 0,
+        "sourcesReturned": 4,
+        "leadIntentDetected": false,
+        "timestamp": "2026-12-04T21:50:58.462Z"
+      },
+      {
+        "id": "q-1796421039134-tweb",
+        "question": "What solutions does ALTA Computec offer?",
+        "topic": "General / Uncategorized",
+        "confidence": "high",
+        "latencyMs": 5092,
+        "sourceClicks": 0,
+        "sourcesReturned": 4,
+        "leadIntentDetected": false,
+        "timestamp": "2026-12-04T21:50:39.134Z"
+      },
       {
         "id": "q-1796203253289-0cgm",
         "question": "When was ALTA Computec established and what solutions does it offer?",

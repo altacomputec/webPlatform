@@ -203,7 +203,7 @@ export const AskAiWidget: React.FC = () => {
           }),
         });
 
-        if (!res.ok || !res.body) {
+        if (!res.ok) {
           let errMsg = `Request failed (${res.status})`;
           try {
             const errJson = await res.json();
@@ -218,78 +218,203 @@ export const AskAiWidget: React.FC = () => {
           return;
         }
 
+        const contentType = (res.headers.get('content-type') || '').toLowerCase();
+
+        // Direct JSON response (e.g. non-streaming server or proxy)
+        if (contentType.includes('application/json')) {
+          const data = (await res.json()) as {
+            answer?: string;
+            sources?: AskAiSourceCitation[];
+            confidence?: 'high' | 'medium' | 'none';
+            leadIntentDetected?: boolean;
+            latencyMs?: number;
+            error?: string;
+          };
+          if (data.error || !data.answer) {
+            setMessages((prev) =>
+              prev.map((m) =>
+                m.id === assistantId
+                  ? { ...m, error: data.error || 'Ask AI returned an empty response.' }
+                  : m,
+              ),
+            );
+          } else {
+            setMessages((prev) =>
+              prev.map((m) =>
+                m.id === assistantId
+                  ? {
+                      ...m,
+                      text: data.answer || '',
+                      sources: data.sources,
+                      confidence: data.confidence,
+                      leadIntentDetected: data.leadIntentDetected,
+                      latencyMs: data.latencyMs,
+                    }
+                  : m,
+              ),
+            );
+          }
+          setIsStreaming(false);
+          return;
+        }
+
+        // Guard against static hosting returning SPA index.html for /api/*
+        if (contentType.includes('text/html') || !res.body) {
+          setMessages((prev) =>
+            prev.map((m) =>
+              m.id === assistantId
+                ? {
+                    ...m,
+                    error:
+                      'Ask AI backend service is unreachable on this host. Ensure the Node.js server (npm start) is running and GEMINI_API_KEY is configured.',
+                  }
+                : m,
+            ),
+          );
+          setIsStreaming(false);
+          return;
+        }
+
         const reader = res.body.getReader();
         const decoder = new TextDecoder();
         let buffer = '';
+        let receivedText = '';
+        let receivedError = '';
+
+        const processRawEvent = (rawEvent: string) => {
+          const dataLines = rawEvent
+            .split('\n')
+            .filter((l) => l.startsWith('data:'))
+            .map((l) => l.slice(5).trimStart());
+          if (dataLines.length === 0) return;
+
+          const payloadStr = dataLines.join('\n');
+          try {
+            const evt = JSON.parse(payloadStr) as {
+              type: string;
+              text?: string;
+              sources?: AskAiSourceCitation[];
+              confidence?: 'high' | 'medium' | 'none';
+              leadIntentDetected?: boolean;
+              latencyMs?: number;
+              error?: string;
+            };
+
+            if (evt.type === 'meta') {
+              setMessages((prev) =>
+                prev.map((m) =>
+                  m.id === assistantId
+                    ? {
+                        ...m,
+                        sources: evt.sources,
+                        confidence: evt.confidence,
+                        leadIntentDetected: evt.leadIntentDetected,
+                      }
+                    : m,
+                ),
+              );
+            } else if (evt.type === 'delta' && evt.text) {
+              receivedText += evt.text;
+              setMessages((prev) =>
+                prev.map((m) =>
+                  m.id === assistantId ? { ...m, text: m.text + evt.text } : m,
+                ),
+              );
+            } else if (evt.type === 'done') {
+              setMessages((prev) =>
+                prev.map((m) =>
+                  m.id === assistantId
+                    ? {
+                        ...m,
+                        latencyMs: evt.latencyMs,
+                        sources: evt.sources ?? m.sources,
+                        confidence: evt.confidence ?? m.confidence,
+                      }
+                    : m,
+                ),
+              );
+            } else if (evt.type === 'error') {
+              receivedError = evt.error || 'Gemini AI request error.';
+              setMessages((prev) =>
+                prev.map((m) =>
+                  m.id === assistantId
+                    ? { ...m, error: receivedError }
+                    : m,
+                ),
+              );
+            }
+          } catch {
+            // ignore malformed frame
+          }
+        };
 
         while (true) {
           const { done, value } = await reader.read();
-          if (done) break;
-          buffer += decoder.decode(value, { stream: true });
+          if (value) {
+            buffer += decoder.decode(value, { stream: !done }).replace(/\r\n/g, '\n');
+          } else if (done) {
+            buffer += decoder.decode(undefined, { stream: false }).replace(/\r\n/g, '\n');
+          }
 
           const events = buffer.split('\n\n');
-          buffer = events.pop() || '';
+          buffer = done ? '' : (events.pop() || '');
 
           for (const rawEvent of events) {
-            const dataLine = rawEvent
-              .split('\n')
-              .find((l) => l.startsWith('data: '));
-            if (!dataLine) continue;
-            try {
-              const evt = JSON.parse(dataLine.slice(6)) as {
-                type: string;
-                text?: string;
-                sources?: AskAiSourceCitation[];
-                confidence?: 'high' | 'medium' | 'none';
-                leadIntentDetected?: boolean;
-                latencyMs?: number;
-                error?: string;
-              };
-
-              if (evt.type === 'meta') {
-                setMessages((prev) =>
-                  prev.map((m) =>
-                    m.id === assistantId
-                      ? {
-                          ...m,
-                          sources: evt.sources,
-                          confidence: evt.confidence,
-                          leadIntentDetected: evt.leadIntentDetected,
-                        }
-                      : m,
-                  ),
-                );
-              } else if (evt.type === 'delta' && evt.text) {
-                setMessages((prev) =>
-                  prev.map((m) =>
-                    m.id === assistantId ? { ...m, text: m.text + evt.text } : m,
-                  ),
-                );
-              } else if (evt.type === 'done') {
-                setMessages((prev) =>
-                  prev.map((m) =>
-                    m.id === assistantId
-                      ? {
-                          ...m,
-                          latencyMs: evt.latencyMs,
-                          sources: evt.sources ?? m.sources,
-                          confidence: evt.confidence ?? m.confidence,
-                        }
-                      : m,
-                  ),
-                );
-              } else if (evt.type === 'error') {
-                setMessages((prev) =>
-                  prev.map((m) =>
-                    m.id === assistantId
-                      ? { ...m, error: evt.error || 'Gemini AI request error.' }
-                      : m,
-                  ),
-                );
-              }
-            } catch {
-              // ignore partial frame
+            if (rawEvent.trim()) {
+              processRawEvent(rawEvent);
             }
+          }
+          if (done) break;
+        }
+
+        // If SSE stream closed without text or explicit error (e.g., proxy buffered/dropped stream), retry once via non-streaming JSON
+        if (!receivedText && !receivedError) {
+          const fallbackRes = await fetch('/api/ask-ai/chat', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              question: trimmed,
+              conversationId,
+              history: historySnapshot,
+              stream: false,
+            }),
+          });
+          const fallbackData = (await fallbackRes.json().catch(() => ({}))) as {
+            answer?: string;
+            sources?: AskAiSourceCitation[];
+            confidence?: 'high' | 'medium' | 'none';
+            leadIntentDetected?: boolean;
+            latencyMs?: number;
+            error?: string;
+          };
+          if (fallbackRes.ok && fallbackData.answer) {
+            setMessages((prev) =>
+              prev.map((m) =>
+                m.id === assistantId
+                  ? {
+                      ...m,
+                      text: fallbackData.answer || '',
+                      sources: fallbackData.sources,
+                      confidence: fallbackData.confidence,
+                      leadIntentDetected: fallbackData.leadIntentDetected,
+                      latencyMs: fallbackData.latencyMs,
+                    }
+                  : m,
+              ),
+            );
+          } else {
+            setMessages((prev) =>
+              prev.map((m) =>
+                m.id === assistantId
+                  ? {
+                      ...m,
+                      error:
+                        fallbackData.error ||
+                        'Unable to receive a response from Ask AI. Please verify GEMINI_API_KEY is configured on the live server.',
+                    }
+                  : m,
+              ),
+            );
           }
         }
       } catch (err) {

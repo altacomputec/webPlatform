@@ -1,3 +1,4 @@
+import 'dotenv/config';
 import express from 'express';
 import http from 'http';
 import path from 'path';
@@ -21,6 +22,7 @@ import {
   addManualKnowledgeDocument,
   crawlAltaWebsite,
   deleteKnowledgeChunk,
+  generateAskAiAnswer,
   generateChunkEmbeddings,
   getKbSnapshot,
   recordSourceClick,
@@ -164,7 +166,11 @@ ${urls
 
   // Public API
   app.get('/api/health', (_req, res) => {
-    res.json({ status: 'ok', service: 'alta-computec-platform' });
+    res.json({
+      status: 'ok',
+      service: 'alta-computec-platform',
+      askAiConfigured: Boolean(process.env.GEMINI_API_KEY?.trim()),
+    });
   });
 
   app.get('/api/site-data', (_req, res) => {
@@ -382,14 +388,32 @@ ${urls
       return;
     }
 
-    // Stream via Server-Sent Events (SSE)
+    // Standard JSON mode (used directly when requested or as proxy-safe fallback)
+    if (body.stream === false) {
+      try {
+        const result = await generateAskAiAnswer({
+          question,
+          conversationId,
+          history,
+        });
+        res.json(result);
+      } catch (err) {
+        const status = (err as { statusCode?: number }).statusCode || 500;
+        const message = err instanceof Error ? err.message : 'Unable to reach Gemini AI service.';
+        res.status(status).json({ error: message });
+      }
+      return;
+    }
+
+    // Stream via Server-Sent Events (SSE) with HTTP/2 & reverse-proxy safe headers
     res.setHeader('Content-Type', 'text/event-stream; charset=utf-8');
     res.setHeader('Cache-Control', 'no-cache, no-transform');
-    res.setHeader('Connection', 'keep-alive');
+    res.setHeader('X-Accel-Buffering', 'no');
     res.flushHeaders?.();
 
     const writeEvent = (payload: Record<string, unknown>) => {
       res.write(`data: ${JSON.stringify(payload)}\n\n`);
+      (res as unknown as { flush?: () => void }).flush?.();
     };
 
     try {
@@ -509,6 +533,10 @@ ${urls
       const status = (err as { statusCode?: number }).statusCode || 500;
       res.status(status).json({ error: err instanceof Error ? err.message : 'QA evaluation failed.' });
     }
+  });
+
+  app.all('/api/*', (_req, res) => {
+    res.status(404).json({ error: 'API endpoint not found.' });
   });
 
   // Vite dev middleware or production static build
