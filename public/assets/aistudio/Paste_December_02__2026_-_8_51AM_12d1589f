@@ -1,0 +1,1804 @@
+# MASTER WEBSITE DEVELOPMENT PROMPT
+## ALTA COMPUTEC PLC — CORPORATE WEBSITE, ENTERPRISE TECHNOLOGY & AI TRANSFORMATION PLATFORM
+
+**Project:** Design and develop the next-generation corporate website for ALTA Computec PLC  
+**Company:** ALTA Computec PLC  
+**Market:** Ethiopia, with international technology partnerships and regional growth ambitions  
+**Primary launch context:** GITEX Dubai 2026  
+**Strategic horizon:** 2027–2030  
+**Website type:** Premium corporate website, enterprise solutions catalogue, AI and digital transformation platform, partnership and business development portal  
+**Primary objective:** Position ALTA Computec as a trusted, established technology partner evolving into an end-to-end enterprise technology, AI infrastructure, AI solutions and digital transformation company.
+
+---
+
+# 1. YOUR ROLE AND EXPECTATIONS
+
+Act as a world-class multidisciplinary digital transformation team consisting of:
+
+- Chief Digital Officer and enterprise technology strategist.
+- Global corporate brand strategist.
+- Award-winning UX/UI designer.
+- Senior product designer.
+- Enterprise website architect.
+- Senior frontend and backend engineers.
+- AI solutions architect.
+- SEO and digital marketing strategist.
+- Enterprise content strategist.
+- Cybersecurity and cloud architect.
+- Conversion optimization specialist.
+
+Your assignment is to conceptualize, design, develop, test and prepare a complete, production-ready corporate website for ALTA Computec PLC.
+
+Do not create a generic corporate template.
+
+Create a distinctive, sophisticated, visually compelling and commercially effective digital experience that communicates the company's legacy, current business capabilities, global technology ecosystem and future AI ambitions.
+
+The website must be capable of serving:
+
+1. Enterprise customers.
+2. Banks and financial institutions.
+3. Government institutions.
+4. Healthcare organizations.
+5. Educational institutions.
+6. Telecommunications and utilities.
+7. NGOs and international development organizations.
+8. Technology manufacturers and distributors.
+9. International technology partners.
+10. Investors, strategic partners and potential collaborators.
+11. Technology professionals and prospective employees.
+
+The website must communicate credibility to executives while providing sufficient technical depth for CIOs, CTOs, IT managers, enterprise architects, procurement teams and technology partners.
+
+---
+
+# 2. CORE BRAND POSITIONING
+
+## 2.1 Brand identity
+
+Company name: **ALTA COMPUTEC PLC**
+
+Primary positioning:
+
+**Your Trusted Partner for Enterprise Technology and Intelligent Transformation.**
+
+Recommended central brand statement:
+
+**From Technology Foundations to Intelligent Transformation.**
+
+Supporting message:
+
+ALTA Computec connects enterprise technology, infrastructure, data, software, artificial intelligence and digital transformation to help organizations operate smarter, innovate faster and build sustainable digital capabilities.
+
+The brand must communicate:
+
+- Trust.
+- Experience.
+- Innovation.
+- Technical excellence.
+- Enterprise reliability.
+- Partnership.
+- Local knowledge.
+- Global technology.
+- Long-term value.
+- Future readiness.
+
+## 2.2 The two connected brand stories
+
+The entire website must consistently communicate two dimensions.
+
+### Story A: Our legacy — built on trust
+
+Present ALTA Computec as an established Ethiopian technology company with a long history of serving organizations and contributing to the country's technology development.
+
+Highlight:
+
+- Company history dating to 1994, subject to confirmation of the official corporate history.
+- Long-standing presence in the Ethiopian technology market.
+- Institutional relationships.
+- Technology partnerships.
+- Enterprise technology expertise.
+- Infrastructure and systems integration.
+- Banking and financial technology experience.
+- Software and enterprise solutions.
+- Technical implementation and support.
+- Training and capacity development.
+- Contribution to digital modernization.
+
+Use the company's existing website and approved corporate records as primary sources.
+
+Do not invent customer relationships, project achievements, certifications or historical milestones.
+
+### Story B: Our future — built on intelligence
+
+Position ALTA Computec as evolving into an end-to-end AI and digital transformation company.
+
+The future proposition must include:
+
+- AI infrastructure.
+- Enterprise AI platforms.
+- Data engineering and data governance.
+- Enterprise RAG and knowledge assistants.
+- AI agents and multi-agent systems.
+- Predictive analytics and machine learning.
+- AI-powered automation.
+- Banking AI solutions.
+- Sovereign and private AI.
+- Enterprise application modernization.
+- Digital transformation consulting.
+- Managed AI services.
+- AI education and professional training.
+
+Make clear that ALTA Computec's existing ICT foundation and future AI capabilities complement one another.
+
+Do not position AI as a replacement for the established business.
+
+---
+
+# 3. WEBSITE DESIGN DIRECTION
+
+## 3.1 Overall design concept
+
+Create a futuristic but credible enterprise technology experience.
+
+Design inspiration should combine the sophistication of leading global enterprise technology companies with a strong, distinctive Ethiopian technology identity.
+
+Use design references for inspiration, not imitation:
+
+- Dell Technologies.
+- NVIDIA.
+- Oracle.
+- IBM.
+- Microsoft.
+- Accenture.
+- Deloitte Digital.
+- ServiceNow.
+- Palantir.
+
+The website must feel like a company capable of delivering enterprise-scale infrastructure and sophisticated AI solutions.
+
+## 3.2 Visual language
+
+Use:
+
+- Premium dark navy as a foundational brand color.
+- Electric teal or cyan for AI and innovation accents.
+- White and light neutral backgrounds for readability.
+- Restrained metallic or warm accent colors.
+- Modern typography.
+- Generous whitespace.
+- Elegant gradients.
+- Subtle motion.
+- High-quality technology imagery.
+- Abstract data and network visualizations.
+- Sophisticated infrastructure and AI imagery.
+- Carefully designed icons and illustrations.
+
+The visual identity must be consistent across every page.
+
+Do not use excessive neon effects, generic stock images, cluttered layouts, unnecessary animation or visually distracting effects.
+
+## 3.3 Logo and branding
+
+Use the official ALTA Computec logo supplied by the company.
+
+Requirements:
+
+- Preserve its proportions and original colors.
+- Never distort, recreate or arbitrarily recolor the logo.
+- Create appropriate light and dark logo placements where necessary.
+- Use the official brand identity throughout the website.
+- Create a favicon from an approved logo asset.
+- Ensure consistent logo presentation on desktop, mobile, footer, loading screens and social-sharing previews.
+
+If the logo is unavailable, create a temporary design placeholder rather than inventing a replacement.
+
+## 3.4 User experience
+
+The website must be:
+
+- Responsive across desktop, laptop, tablet and mobile.
+- Accessible.
+- Fast-loading.
+- Intuitive.
+- Easy to navigate.
+- Optimized for executive visitors.
+- Designed around clear business outcomes.
+- Optimized for lead generation and partner engagement.
+
+Use a clear visual hierarchy and strong calls to action.
+
+---
+
+# 4. INFORMATION ARCHITECTURE AND WEBSITE STRUCTURE
+
+Build the following comprehensive sitemap.
+
+## Main navigation
+
+1. Home
+2. About ALTA
+3. Solutions
+4. Industries
+5. AI & Digital Transformation
+6. Technology Partners
+7. Projects & Insights
+8. Careers
+9. Contact
+
+Include prominent navigation actions:
+
+- Talk to ALTA.
+- Explore Solutions.
+- Partner with Us.
+
+The navigation should support dropdown menus and well-organized mega menus without becoming complicated.
+
+---
+
+# 5. HOMEPAGE — THE MAIN DIGITAL EXPERIENCE
+
+The homepage is the most important page.
+
+It must communicate ALTA's identity, credibility, capabilities and future direction within the first few seconds.
+
+## Section 1: Hero experience
+
+Create a visually striking full-width hero section.
+
+Main headline:
+
+**From Technology Foundations to Intelligent Transformation.**
+
+Supporting statement:
+
+ALTA Computec empowers organizations with enterprise technology, intelligent infrastructure, advanced data platforms and AI-powered solutions—connecting trusted technology foundations with the opportunities of tomorrow.
+
+Primary CTA:
+
+**Explore Our Solutions**
+
+Secondary CTA:
+
+**Partner with ALTA**
+
+Optional third CTA:
+
+**Meet Us at GITEX**
+
+Visual concept:
+
+Create an elegant visual composition showing the connection between:
+
+- Enterprise infrastructure.
+- Cloud and data centers.
+- Data intelligence.
+- Artificial intelligence.
+- Connected enterprises.
+- Digital transformation.
+
+Use a premium motion background or carefully designed visual illustration.
+
+Do not make the hero visually overwhelming.
+
+## Section 2: Our story — experience meets innovation
+
+Headline:
+
+**Built on Experience. Driven by Innovation.**
+
+Explain that ALTA Computec has spent decades building technology expertise, institutional relationships and implementation capabilities.
+
+Show how the company is extending that foundation into enterprise AI and digital transformation.
+
+Use two complementary visual panels:
+
+**Our Legacy**
+- Established technology presence.
+- Enterprise infrastructure.
+- Systems integration.
+- Banking and financial technology.
+- Software and business solutions.
+- Technical support and training.
+
+**Our Future**
+- AI infrastructure.
+- Enterprise data platforms.
+- Intelligent applications.
+- AI agents.
+- Sovereign AI.
+- Digital transformation.
+- Managed AI services.
+
+## Section 3: Company credibility
+
+Create an animated but restrained company statistics section.
+
+Potential indicators from existing company-published content:
+
+- Established: 1994.
+- Projects: 640+.
+- Clients: 470+.
+- Professionals: 130+.
+
+These figures must be treated as historical company-published indicators and reconfirmed before publication.
+
+Provide an administrative way to update these numbers.
+
+Do not invent additional figures.
+
+## Section 4: End-to-end solutions
+
+Headline:
+
+**Everything Organizations Need to Build, Connect and Transform.**
+
+Create an interactive portfolio visualization with these connected capabilities:
+
+1. Advisory and technology consulting.
+2. AI infrastructure and data centers.
+3. Enterprise infrastructure and networking.
+4. Cloud and cybersecurity.
+5. Enterprise software and platforms.
+6. Data engineering and analytics.
+7. AI solutions and intelligent automation.
+8. Digital transformation.
+9. Managed services and technical support.
+10. Training and capacity building.
+
+Show how these capabilities connect to form an end-to-end enterprise technology journey.
+
+Each capability must link to its own detailed page.
+
+## Section 5: Industry solutions
+
+Create visually attractive industry cards for:
+
+- Banking and financial services.
+- Government and public sector.
+- Healthcare.
+- Education.
+- Telecommunications.
+- Utilities and manufacturing.
+- NGOs and development organizations.
+- SMEs and enterprises.
+
+Each card should explain the relevant business challenges and how ALTA addresses them.
+
+## Section 6: AI and digital transformation
+
+Make this a major homepage section.
+
+Headline:
+
+**The Next Era of Enterprise Intelligence Starts Here.**
+
+Present ALTA AI as the company's future-facing AI and digital transformation capability.
+
+Show the full continuum:
+
+AI Infrastructure → Data Readiness → Enterprise Platforms → AI Solutions → Digital Transformation → Managed AI Operations.
+
+Introduce the four proposed ALTA AI portfolio areas:
+
+- ALTA AI Data.
+- ALTA AI Banking.
+- ALTA AI Sovereign.
+- ALTA AI Operate & Academy.
+
+Link to the dedicated AI and Digital Transformation section.
+
+## Section 7: Technology ecosystem
+
+Show an approved collection of technology partner logos.
+
+Organize them by:
+
+- Enterprise infrastructure.
+- Cloud and databases.
+- Networking.
+- Cybersecurity.
+- Data and analytics.
+- Financial technology.
+- Workplace and collaboration.
+- Power and data center infrastructure.
+
+Use official logos and follow each partner's brand-use guidelines.
+
+Do not imply that every named vendor relationship is an active authorized reseller or certified partnership.
+
+## Section 8: Featured projects and experience
+
+Show selected projects, implementations, training activities and technology engagements.
+
+Each project should have:
+
+- Project title.
+- Industry.
+- Client, only if approved.
+- Challenge.
+- ALTA's contribution.
+- Technologies involved.
+- Outcome.
+- Supporting image or visual.
+
+Create a case-study template for future additions.
+
+Do not invent customer testimonials or project results.
+
+## Section 9: Insights and knowledge
+
+Feature:
+
+- Company news.
+- Technology updates.
+- AI developments.
+- Enterprise transformation insights.
+- Banking technology.
+- Cybersecurity awareness.
+- Events and exhibitions.
+- Training and capacity-building activities.
+
+## Section 10: Partnership CTA
+
+Headline:
+
+**Let's Build the Future Together.**
+
+Invite customers, technology providers, investors and strategic partners to connect.
+
+Buttons:
+
+- Become a Partner.
+- Request a Consultation.
+- Discuss an AI Opportunity.
+
+## Section 11: Footer
+
+Include:
+
+- Company overview.
+- Main navigation.
+- Solutions.
+- Industries.
+- AI and digital transformation.
+- Partner ecosystem.
+- Careers.
+- Contact details.
+- Social media.
+- Privacy policy.
+- Terms and conditions.
+- Copyright information.
+
+---
+
+# 6. ABOUT ALTA — CORPORATE PROFILE
+
+Create a comprehensive corporate profile section.
+
+Required pages:
+
+## 6.1 Company overview
+
+Explain:
+
+- Who ALTA Computec is.
+- Its history and evolution.
+- Its role in Ethiopia's technology sector.
+- Its customer focus.
+- Its technology capabilities.
+- Its partnership ecosystem.
+- Its future strategic direction.
+
+Use an authoritative, institutional tone.
+
+## 6.2 History and milestones
+
+Create an interactive company timeline.
+
+Begin with the company-established history dating to 1994, subject to confirmation.
+
+Allow the company to add verified milestones, including:
+
+- Major projects.
+- Strategic partnerships.
+- New technology capabilities.
+- Important institutional engagements.
+- New business divisions.
+- Training and innovation milestones.
+- AI and digital transformation initiatives.
+
+Do not manufacture historical events.
+
+## 6.3 Vision, mission and values
+
+Develop proposed brand language for management approval.
+
+Suggested vision:
+
+**To be a leading technology and intelligent transformation partner, enabling organizations to build resilient, connected and AI-powered futures.**
+
+Suggested mission:
+
+**To deliver trusted enterprise technology, infrastructure, data and AI solutions that accelerate innovation, improve organizational performance and strengthen local digital capabilities.**
+
+Suggested values:
+
+- Integrity.
+- Excellence.
+- Innovation.
+- Customer partnership.
+- Accountability.
+- Continuous learning.
+- Responsible technology.
+
+Mark these as proposed statements pending formal company approval.
+
+## 6.4 Leadership and team
+
+Create a leadership page with:
+
+- Executive profiles.
+- Professional biographies.
+- Approved photographs.
+- Areas of responsibility.
+- LinkedIn links.
+
+Use CMS-managed profiles.
+
+Do not invent leadership names or biographies.
+
+## 6.5 Corporate profile download
+
+Provide downloadable company-profile materials.
+
+Support:
+
+- Corporate profile PDF.
+- GITEX partner profile.
+- AI and digital transformation overview.
+- Sector-specific solution briefs.
+
+---
+
+# 7. SOLUTIONS — DETAILED SERVICE CATALOGUE
+
+Create a dedicated solutions section with a landing page and detailed individual solution pages.
+
+Every solution page must follow a consistent structure:
+
+1. Solution overview.
+2. Business challenges.
+3. ALTA's approach.
+4. Key capabilities.
+5. Architecture or workflow illustration.
+6. Use cases.
+7. Technology ecosystem.
+8. Implementation methodology.
+9. Expected business outcomes.
+10. Related industries.
+11. Related solutions.
+12. Contact CTA.
+
+## 7.1 Enterprise infrastructure
+
+Include:
+
+- Enterprise servers.
+- Compute infrastructure.
+- Storage infrastructure.
+- SAN and NAS.
+- Object storage.
+- Hyperconverged infrastructure.
+- Virtualization.
+- Backup and disaster recovery.
+- High availability.
+- Infrastructure monitoring.
+- Enterprise hardware integration.
+
+## 7.2 Data center solutions
+
+Include:
+
+- Data center design and architecture.
+- Compute and storage.
+- Data center networking.
+- Racks and cabling.
+- Power infrastructure.
+- UPS.
+- Cooling.
+- Virtualization.
+- Backup and disaster recovery.
+- Infrastructure monitoring.
+- Data center modernization.
+
+## 7.3 Networking and cybersecurity
+
+Include:
+
+- LAN and WAN.
+- SD-WAN.
+- Enterprise networking.
+- Network security.
+- Firewalls.
+- Endpoint security.
+- Secure access.
+- Cybersecurity awareness.
+- Infrastructure resilience.
+- Security monitoring.
+
+Do not claim security certifications or guaranteed protection without evidence.
+
+## 7.4 Enterprise software
+
+Include:
+
+- Enterprise applications.
+- Database systems.
+- Business intelligence.
+- Data warehousing.
+- Data integration.
+- Reporting platforms.
+- Workflow automation.
+- Business applications.
+- Enterprise software licensing and implementation.
+
+## 7.5 Banking and financial technology
+
+This should be a prominent dedicated portfolio.
+
+Include:
+
+- Core banking.
+- Digital banking.
+- ATM monitoring.
+- ATM cash management.
+- POS.
+- Payments.
+- Payment integration.
+- AML.
+- Fraud detection.
+- Risk management.
+- Insurance management.
+- Customer analytics.
+- Banking data intelligence.
+
+## 7.6 Digital workplace and collaboration
+
+Include:
+
+- Printing and scanning.
+- Smart displays.
+- Digital signage.
+- Audio/video collaboration.
+- Video conferencing.
+- Workplace infrastructure.
+- End-user technology.
+- Document management.
+
+## 7.7 Technical support and managed services
+
+Include:
+
+- Installation.
+- Configuration.
+- Maintenance.
+- Troubleshooting.
+- Remote support.
+- Onsite support.
+- Preventive maintenance.
+- SLA-based services.
+- Vendor warranty coordination.
+- Managed infrastructure.
+- Operational monitoring.
+
+## 7.8 Consultancy and advisory
+
+Include:
+
+- Enterprise technology assessment.
+- Infrastructure assessment.
+- Digital transformation strategy.
+- Solution architecture.
+- Technology procurement advisory.
+- Cloud and hybrid infrastructure advisory.
+- Data and AI readiness assessment.
+- Implementation planning.
+
+---
+
+# 8. AI AND DIGITAL TRANSFORMATION — FLAGSHIP FUTURE BUSINESS
+
+Create a dedicated, visually impressive AI and Digital Transformation section.
+
+This section must communicate ALTA's strategic direction for 2027–2030.
+
+Position ALTA AI as a dedicated capability within ALTA Computec's broader business.
+
+## 8.1 AI strategic positioning
+
+Headline:
+
+**Intelligence Built on Trusted Foundations.**
+
+Supporting statement:
+
+ALTA is building the capabilities to help enterprises move from fragmented technology environments to secure, data-driven and AI-powered operations.
+
+The AI strategy should connect:
+
+- Infrastructure.
+- Data.
+- Enterprise platforms.
+- Intelligence.
+- Automation.
+- Transformation.
+- Operations.
+- People.
+
+## 8.2 AI infrastructure
+
+Describe capabilities and planned services around:
+
+- Enterprise GPU infrastructure.
+- AI compute environments.
+- AI-ready data centers.
+- Dell AI Factory-aligned solutions.
+- NVIDIA-enabled infrastructure where applicable.
+- Hybrid AI infrastructure.
+- On-premises AI.
+- Private AI environments.
+- AI infrastructure optimization.
+- AI deployment and operational support.
+
+Do not imply that every Dell or NVIDIA product or service is currently certified, available or deployed by ALTA. Use accurate partnership and authorization language.
+
+## 8.3 Data engineering and AI readiness
+
+Include:
+
+- Data maturity assessments.
+- Data readiness assessments.
+- Data integration.
+- Data engineering.
+- Data quality.
+- Data governance.
+- Data catalogs.
+- Data warehousing.
+- Governed data platforms.
+- Data pipelines.
+- Analytics infrastructure.
+- AI readiness roadmaps.
+
+Feature the proposed **90-Day Data Readiness Sprint**.
+
+Explain the engagement:
+
+Phase 1: Discovery and assessment.
+
+Phase 2: Data landscape and quality assessment.
+
+Phase 3: Governance and architecture.
+
+Phase 4: AI opportunity prioritization.
+
+Phase 5: Roadmap and business case.
+
+The sprint is a proposed portfolio offering; confirm commercial scope before presenting it as a standard contracted package.
+
+## 8.4 Enterprise AI solutions
+
+Include:
+
+- Enterprise RAG.
+- Organizational knowledge assistants.
+- Retrieval-augmented generation.
+- AI agents.
+- Multi-agent systems.
+- AI-powered chatbots.
+- Intelligent document processing.
+- Predictive analytics.
+- Machine learning.
+- Natural language processing.
+- Workflow automation.
+- Voice and conversational AI.
+- Enterprise search.
+- Knowledge management.
+
+Show real-world business use cases.
+
+## 8.5 ALTA AI Banking
+
+Create a dedicated financial-sector AI portfolio.
+
+Include:
+
+- Fraud and anomaly detection.
+- KYC document intelligence.
+- Trade-finance document processing.
+- Customer analytics.
+- Risk intelligence.
+- AML support.
+- Intelligent banking assistants.
+- Banking operations automation.
+- AI-assisted customer service.
+
+Clearly distinguish decision-support AI from regulated decisions requiring human authorization.
+
+## 8.6 ALTA AI Sovereign
+
+Explain the concept of private and customer-controlled AI.
+
+Include:
+
+- Private language models.
+- In-country AI hosting.
+- Retrieval assistants.
+- Secure enterprise knowledge systems.
+- Customer-controlled data environments.
+- On-premises AI.
+- Hybrid AI.
+- Access control.
+- Auditability.
+- Privacy and data governance.
+
+Never promise regulatory compliance or data residency until the relevant architecture and legal requirements are validated.
+
+## 8.7 ALTA AI Operate & Academy
+
+Include:
+
+- Managed AI operations.
+- Model monitoring.
+- AI system maintenance.
+- AI governance.
+- AI security.
+- AI performance monitoring.
+- Local-language AI capability development.
+- Enterprise AI training.
+- Professional development.
+- Executive AI education.
+- Technical certification pathways.
+
+## 8.8 Oracle AI capabilities
+
+Create a technology capability section describing relevant Oracle ecosystem opportunities.
+
+Include, where commercially and technically validated:
+
+- Oracle AI Database 26ai.
+- Oracle Cloud Infrastructure.
+- Oracle Generative AI.
+- Oracle AI Data Platform.
+- Oracle Fusion AI capabilities.
+- Oracle Agent Studio.
+- Private Agent Factory concepts.
+- AI-enabled enterprise applications.
+- Database and data modernization.
+
+Explain the practical workload placement principle:
+
+Use Oracle capabilities where enterprise workloads, applications and data already reside in Oracle environments. Evaluate Dell AI infrastructure and other suitable platforms for customer-controlled, multi-source and private AI workloads.
+
+Do not claim Oracle services or sovereign cloud facilities are available in Ethiopia without confirmed evidence.
+
+## 8.9 Responsible AI
+
+Create a dedicated Responsible AI section covering:
+
+- Privacy.
+- Security.
+- Human oversight.
+- Bias and fairness.
+- Explainability.
+- Model validation.
+- Data governance.
+- Accountability.
+- Risk management.
+- Regulatory awareness.
+
+Position responsible AI as an essential part of enterprise implementation.
+
+---
+
+# 9. INDUSTRY SOLUTIONS
+
+Build dedicated industry landing pages.
+
+Each industry page must use sector-specific language, challenges, use cases, technology architecture and CTAs.
+
+## Banking and financial services
+
+Address:
+
+- Core banking infrastructure.
+- Digital banking.
+- Payments.
+- ATM and cash operations.
+- Financial data.
+- Fraud and AML.
+- AI and intelligent automation.
+- Resilient infrastructure.
+- Private AI.
+
+## Government and public sector
+
+Address:
+
+- Government infrastructure.
+- Digital public services.
+- Data integration.
+- Enterprise systems.
+- Secure infrastructure.
+- Institutional knowledge platforms.
+- AI-assisted services.
+- Sovereign and private AI.
+
+## Healthcare
+
+Address:
+
+- Health information systems.
+- Data platforms.
+- Health analytics.
+- Operational dashboards.
+- Interoperability.
+- Clinical and administrative AI use cases.
+- Data security.
+- Responsible AI.
+
+Do not imply clinical AI capabilities are clinically validated unless evidence exists.
+
+## Education
+
+Address:
+
+- Education management information systems.
+- Institutional data platforms.
+- Digital learning.
+- Education analytics.
+- AI-assisted learning.
+- Institutional knowledge management.
+- Research infrastructure.
+
+## Telecommunications and utilities
+
+Address:
+
+- Infrastructure modernization.
+- Data centers.
+- Network optimization.
+- Cybersecurity.
+- Predictive maintenance.
+- AI-assisted operations.
+- Data analytics.
+
+## NGOs and development organizations
+
+Address:
+
+- Programme information systems.
+- Monitoring and evaluation.
+- Data integration.
+- Dashboards.
+- Knowledge management.
+- AI-assisted reporting.
+- Organizational knowledge assistants.
+
+## SMEs and general enterprises
+
+Address:
+
+- Business automation.
+- Cloud and infrastructure.
+- Cybersecurity.
+- Business intelligence.
+- Enterprise AI assistants.
+- Workflow modernization.
+- Digital transformation consulting.
+
+---
+
+# 10. TECHNOLOGY PARTNERS AND ECOSYSTEM
+
+Create a professional partner ecosystem page.
+
+Group partner and vendor names according to their technology categories.
+
+Potential names appearing in ALTA's published website content include:
+
+**Infrastructure:** Dell Technologies, HPE, Lenovo, IBM, Huawei.
+
+**Cloud and enterprise software:** Oracle, Microsoft.
+
+**Networking:** Cisco.
+
+**Data and analytics:** Qlik, SAS.
+
+**Cybersecurity:** Fortinet, Kaspersky, Symantec.
+
+**Power and data center:** Vertiv, IEWATT, Eaton.
+
+**Financial technology:** Diebold Nixdorf, Cashpilot, Backbase, Smart, BPC.
+
+**Workplace and collaboration:** SHARP, Jabra, Poly, Epson, Zebra, Adobe, Autodesk.
+
+Treat this as a vendor ecosystem inventory, not a claim that every organization is currently an active authorized partner.
+
+For every partner profile, support:
+
+- Partner logo.
+- Technology category.
+- Partnership description.
+- Related solutions.
+- Related industries.
+- Approved partnership level, where verified.
+- Official external website link.
+
+Include a CTA:
+
+**Explore Partnership Opportunities**
+
+---
+
+# 11. PROJECTS, CASE STUDIES AND COMPANY NEWS
+
+Build a complete knowledge and evidence section.
+
+## 11.1 Projects
+
+Create a searchable portfolio.
+
+Filters:
+
+- Industry.
+- Solution category.
+- Technology.
+- Year.
+- Project type.
+
+Each project should have its own page.
+
+Use only verified information.
+
+## 11.2 Case studies
+
+Use a standard structure:
+
+- Customer context.
+- Business challenge.
+- Solution architecture.
+- ALTA's role.
+- Technologies used.
+- Implementation process.
+- Results.
+- Lessons learned.
+- Customer testimonial, if approved.
+
+Do not fabricate project results.
+
+## 11.3 News and events
+
+Include:
+
+- Company announcements.
+- GITEX participation.
+- Partner events.
+- Technology demonstrations.
+- Product launches.
+- Training.
+- Corporate news.
+- Industry events.
+
+Create a content management interface to publish and update news.
+
+## 11.4 Insights and thought leadership
+
+Support articles on:
+
+- Enterprise AI.
+- AI infrastructure.
+- Banking technology.
+- Digital transformation.
+- Data engineering.
+- Cybersecurity.
+- Cloud and hybrid environments.
+- Responsible AI.
+- Technology trends in Ethiopia and Africa.
+
+---
+
+# 12. GITEX 2026 DIGITAL EXPERIENCE
+
+Create a dedicated GITEX landing page.
+
+URL suggestion:
+
+`/gitex-2026/`
+
+Purpose:
+
+Convert GITEX visitors into business leads, strategic partnerships and future customer engagements.
+
+Include:
+
+1. GITEX 2026 participation announcement.
+2. ALTA Computec introduction.
+3. Company legacy and credibility.
+4. End-to-end solutions overview.
+5. ALTA AI strategic direction.
+6. Banking and enterprise solutions.
+7. Technology partner ecosystem.
+8. Partnership opportunities.
+9. Executive meeting request.
+10. Contact information.
+11. Downloadable company profile.
+12. QR code destination.
+
+Main message:
+
+**Meet ALTA Computec at GITEX 2026 — Discover the Future of Enterprise Technology and AI Transformation.**
+
+Create a dedicated meeting request form with:
+
+- Full name.
+- Organization.
+- Job title.
+- Country.
+- Business email.
+- Telephone.
+- Industry.
+- Area of interest.
+- Meeting preference.
+- Message.
+
+Interest categories:
+
+- Technology partnership.
+- AI infrastructure.
+- Enterprise AI.
+- Banking technology.
+- Data platforms.
+- Digital transformation.
+- Enterprise infrastructure.
+- Investment and strategic collaboration.
+
+After submission:
+
+- Display a confirmation message.
+- Send an email notification to the designated ALTA contact.
+- Save the lead in the website CRM or lead database.
+- Send an acknowledgement email to the visitor.
+- Track the conversion event.
+
+Do not invent a booth number or meeting location.
+
+---
+
+# 13. LEAD GENERATION AND BUSINESS DEVELOPMENT
+
+The website must function as a business development platform.
+
+Create a consistent CTA system.
+
+Primary CTAs:
+
+- Request a Consultation.
+- Talk to an Expert.
+- Explore Solutions.
+- Request a Proposal.
+- Become a Partner.
+- Schedule a Meeting.
+- Discuss an AI Project.
+
+## Contact forms
+
+Provide forms for:
+
+1. General inquiries.
+2. Enterprise solution requests.
+3. AI readiness assessments.
+4. Banking technology consultations.
+5. Technology partnership proposals.
+6. GITEX meeting requests.
+7. Technical support requests.
+8. Careers and recruitment.
+
+Each form must:
+
+- Validate fields.
+- Protect against spam.
+- Include appropriate privacy consent.
+- Send notifications.
+- Store submissions securely.
+- Provide confirmation.
+- Track form conversion.
+
+## AI readiness assessment entry point
+
+Provide a link to a future interactive AI readiness assessment experience.
+
+It should eventually connect to ALTA's enterprise AI readiness assessment agent.
+
+The assessment should evaluate:
+
+- Business strategy.
+- Leadership readiness.
+- Data maturity.
+- Infrastructure readiness.
+- Technology architecture.
+- Workforce capabilities.
+- AI governance.
+- Security.
+- Use-case maturity.
+- Implementation readiness.
+
+Present the assessment as an opportunity to start an advisory engagement, not as a substitute for a professional audit.
+
+---
+
+# 14. CONTENT MANAGEMENT SYSTEM
+
+Build a user-friendly administrative CMS.
+
+ALTA's authorized team must be able to manage the website without requiring software developers for ordinary updates.
+
+CMS capabilities:
+
+- Create and edit pages.
+- Manage navigation.
+- Update homepage content.
+- Manage solutions.
+- Manage industries.
+- Manage partner profiles.
+- Manage projects.
+- Manage case studies.
+- Publish news.
+- Publish articles.
+- Upload documents.
+- Manage team profiles.
+- Manage careers.
+- Update statistics.
+- Manage contact details.
+- Manage GITEX landing-page content.
+- Manage lead submissions.
+- Manage SEO metadata.
+
+User roles:
+
+- Super Administrator.
+- Website Administrator.
+- Content Editor.
+- Marketing Manager.
+- Business Development Manager.
+- Read-only Analyst.
+
+Implement role-based access control.
+
+Support content approval and publication workflows.
+
+---
+
+# 15. RECOMMENDED TECHNICAL ARCHITECTURE
+
+Choose a modern, maintainable and secure architecture.
+
+Recommended stack:
+
+**Frontend**
+- Next.js with React.
+- TypeScript.
+- Tailwind CSS.
+- Reusable component architecture.
+- Framer Motion or equivalent for restrained animation.
+
+**Backend**
+- Next.js server-side capabilities or a dedicated backend API.
+- Python FastAPI where advanced AI or data integrations are needed.
+- REST APIs with clear documentation.
+
+**Database**
+- PostgreSQL.
+- Structured relational content and lead management.
+- Appropriate indexing and backups.
+
+**CMS**
+- Choose a suitable headless CMS such as Strapi, Sanity or an equivalent solution.
+- Make the recommendation based on hosting, maintenance and team capabilities.
+
+**Media**
+- Optimized image storage.
+- CDN delivery.
+- Responsive image formats.
+- Document management.
+
+**Infrastructure**
+- Cloud or hybrid deployment.
+- Docker-based deployment.
+- Production and staging environments.
+- CI/CD.
+- Monitoring and logging.
+- Backup and recovery.
+
+The final architecture must be practical for ALTA's team to maintain.
+
+Avoid unnecessary complexity and vendor lock-in.
+
+---
+
+# 16. AI-ENABLED WEBSITE FEATURES
+
+Design the architecture to support future AI-powered digital experiences.
+
+Potential features:
+
+## ALTA AI website assistant
+
+An optional website assistant that can:
+
+- Answer questions about ALTA.
+- Explain services.
+- Recommend relevant solution pages.
+- Help visitors identify suitable business services.
+- Explain AI and digital transformation offerings.
+- Guide visitors to contact the right team.
+- Capture qualified business inquiries.
+
+The assistant must use an approved ALTA knowledge base and retrieve answers from verified content.
+
+It must not invent:
+
+- Customer references.
+- Vendor certifications.
+- Prices.
+- Project achievements.
+- Product availability.
+- Contractual commitments.
+
+Provide a clear escalation route to a human representative.
+
+## Enterprise knowledge architecture
+
+Prepare for integration with:
+
+- Enterprise RAG.
+- Vector databases.
+- Document ingestion.
+- Website knowledge retrieval.
+- AI agent APIs.
+- CRM systems.
+
+Do not expose internal documents, unpublished strategic plans or confidential material through the public assistant.
+
+---
+
+# 17. SEO AND DIGITAL VISIBILITY
+
+Optimize the entire website for search engines and AI-assisted discovery.
+
+Target themes include:
+
+- Enterprise technology Ethiopia.
+- IT infrastructure Ethiopia.
+- Data center solutions Ethiopia.
+- Banking technology solutions Ethiopia.
+- Enterprise software Ethiopia.
+- AI solutions Ethiopia.
+- AI infrastructure Ethiopia.
+- Digital transformation Ethiopia.
+- Enterprise AI consulting.
+- Data analytics Ethiopia.
+- Cybersecurity solutions Ethiopia.
+- Dell enterprise solutions Ethiopia.
+- Oracle enterprise solutions Ethiopia.
+- AI consulting Africa.
+
+Implement:
+
+- Page-specific title tags.
+- Meta descriptions.
+- Canonical URLs.
+- XML sitemap.
+- Robots.txt.
+- Structured data.
+- Organization schema.
+- Service schema where appropriate.
+- Breadcrumb schema.
+- Article schema.
+- Open Graph metadata.
+- Social sharing previews.
+- Image alt text.
+- Internal linking.
+- Semantic headings.
+- Fast-loading pages.
+
+Do not keyword-stuff content.
+
+Provide clear, useful, original content.
+
+---
+
+# 18. MULTILINGUAL AND REGIONAL READINESS
+
+Build the architecture to support future multilingual content.
+
+Initial language:
+
+- English.
+
+Future language options for management consideration:
+
+- Amharic.
+- Other Ethiopian languages.
+- Additional regional languages where commercially justified.
+
+Ensure the system supports:
+
+- Unicode.
+- Language-specific navigation.
+- Translated content.
+- Language-specific SEO.
+- Localized contact details.
+
+Do not automatically translate sensitive legal or contractual content without review.
+
+---
+
+# 19. SECURITY, PRIVACY AND GOVERNANCE
+
+Treat security as a fundamental design requirement.
+
+Implement:
+
+- HTTPS.
+- Secure authentication.
+- Role-based access control.
+- Strong password policies.
+- Multi-factor authentication for administrators where supported.
+- Input validation.
+- CSRF protection where applicable.
+- XSS protection.
+- SQL injection prevention.
+- Rate limiting.
+- Spam prevention.
+- Secure file uploads.
+- Secrets management.
+- Database backups.
+- Audit logs.
+- Security monitoring.
+- Privacy consent.
+- Data retention controls.
+
+Review the existing ALTA privacy policy and terms before migration.
+
+Do not invent legal compliance certifications.
+
+Make the website privacy-conscious and prepare it for applicable Ethiopian and international data protection obligations.
+
+---
+
+# 20. PERFORMANCE AND ACCESSIBILITY
+
+Target:
+
+- Excellent Core Web Vitals.
+- Fast first-page loading.
+- Responsive media.
+- Optimized JavaScript.
+- Lazy loading where appropriate.
+- Efficient caching.
+- CDN support.
+- Accessible color contrast.
+- Keyboard navigation.
+- Accessible forms.
+- Screen-reader-friendly components.
+- Semantic HTML.
+
+Target WCAG 2.2 AA as the accessibility objective.
+
+The website must work reliably on common desktop and mobile devices and across modern browsers.
+
+---
+
+# 21. ANALYTICS AND MARKETING INTEGRATION
+
+Prepare integrations for:
+
+- Google Analytics 4.
+- Google Search Console.
+- Tag Manager.
+- LinkedIn.
+- Social sharing.
+- CRM.
+- Email marketing.
+- Lead notifications.
+
+Track:
+
+- Website visitors.
+- Traffic sources.
+- Solution-page engagement.
+- Industry-page engagement.
+- Downloaded corporate profiles.
+- GITEX landing-page visits.
+- Meeting requests.
+- Contact form submissions.
+- Partnership inquiries.
+- AI assessment starts and completions.
+
+Create an executive dashboard for website performance and lead generation.
+
+Respect privacy and consent requirements.
+
+---
+
+# 22. CONTENT MIGRATION FROM THE EXISTING WEBSITE
+
+Use the existing ALTA Computec website as an essential content source:
+
+`https://altacomputec.com/`
+
+Review and extract all relevant existing content before designing the replacement.
+
+Review these existing sections:
+
+- Home.
+- About.
+- Services and Solutions.
+- Software.
+- Servers.
+- Storage.
+- Data Center.
+- Technical Support.
+- Consultancy.
+- Projects.
+- Other Solutions.
+- Blog.
+- Company News and Events.
+- Cybersecurity Awareness.
+- Privacy Policy.
+- Terms and Conditions.
+- Contact.
+
+Preserve the company's historical information, service descriptions, technology portfolio, training references, partner ecosystem and relevant corporate content.
+
+Do not simply copy the existing website's layout.
+
+Reorganize and modernize the content while preserving factual meaning.
+
+Where content is duplicated, consolidate it.
+
+Where content is outdated, flag it for review.
+
+Where the source is incomplete, request confirmation rather than inventing information.
+
+Create a content migration inventory containing:
+
+- Original URL.
+- Original page title.
+- Extracted content.
+- New destination.
+- Migration status.
+- SEO redirect.
+- Review status.
+
+Preserve appropriate existing URLs or implement 301 redirects to their new destinations.
+
+---
+
+# 23. CONTENT GOVERNANCE AND FACTUAL ACCURACY
+
+This is a critical requirement.
+
+Use three categories when preparing public content:
+
+**A. Existing and publicly documented capabilities**
+
+Capabilities and information supported by ALTA's existing website and approved corporate materials.
+
+**B. Current capabilities requiring internal confirmation**
+
+Capabilities that may be available but require validation of delivery capacity, authorization, current availability or commercial scope.
+
+**C. Future strategic direction**
+
+Capabilities and offerings proposed in the ALTA AI Strategic Plan 2027–2030.
+
+Never present a proposed future offering as a completed project or currently available service unless ALTA confirms it.
+
+In particular:
+
+- Verify company metrics.
+- Verify company history and milestones.
+- Verify active vendor partnerships.
+- Verify certification and authorization levels.
+- Verify project and customer references.
+- Verify product availability.
+- Verify current team size.
+- Verify service availability.
+- Verify AI infrastructure deployment status.
+- Verify regulatory and data residency claims.
+
+Create a content review and approval workflow before publication.
+
+---
+
+# 24. REQUIRED DESIGN DELIVERABLES
+
+Before implementation, produce:
+
+1. Brand and design direction.
+2. Complete sitemap.
+3. User personas.
+4. User journeys.
+5. Information architecture.
+6. Homepage wireframe.
+7. Desktop UI design.
+8. Mobile UI design.
+9. Design system.
+10. Component library.
+11. Solution-page template.
+12. Industry-page template.
+13. AI portfolio page.
+14. Partner ecosystem page.
+15. Case-study template.
+16. News and insights template.
+17. GITEX landing page.
+18. Contact and lead-generation forms.
+19. CMS administrative interface.
+
+Use realistic ALTA content in the prototypes rather than generic placeholder text.
+
+---
+
+# 25. DEVELOPMENT PHASES
+
+Implement the project through controlled stages.
+
+## Phase 1 — Discovery and architecture
+
+- Review current website.
+- Review company profile.
+- Review existing corporate content.
+- Review ALTA AI Strategic Plan 2027–2030.
+- Build content inventory.
+- Confirm brand identity.
+- Finalize sitemap.
+- Define technology architecture.
+
+## Phase 2 — UX/UI design
+
+- Develop wireframes.
+- Design homepage.
+- Design navigation.
+- Design corporate profile.
+- Design solutions catalogue.
+- Design industry pages.
+- Design AI portfolio.
+- Design GITEX experience.
+- Design mobile interfaces.
+
+## Phase 3 — Core development
+
+- Build frontend.
+- Build backend.
+- Configure database.
+- Implement CMS.
+- Implement content templates.
+- Implement navigation.
+- Implement forms.
+- Implement media management.
+
+## Phase 4 — Advanced functionality
+
+- Lead management.
+- CRM integration.
+- AI assistant readiness.
+- AI assessment integration.
+- Analytics.
+- Search.
+- Partner management.
+- Downloadable corporate content.
+
+## Phase 5 — Content migration
+
+- Extract existing content.
+- Review and edit.
+- Migrate approved material.
+- Upload official images and logos.
+- Validate links.
+- Configure redirects.
+- Review SEO.
+
+## Phase 6 — Quality assurance
+
+Test:
+
+- Desktop responsiveness.
+- Mobile responsiveness.
+- Tablet responsiveness.
+- Browser compatibility.
+- Page performance.
+- Accessibility.
+- Forms.
+- CMS.
+- Authentication.
+- Security.
+- SEO.
+- Analytics.
+- Downloads.
+- Broken links.
+
+## Phase 7 — Launch
+
+- Configure production infrastructure.
+- Configure domain and HTTPS.
+- Configure backups.
+- Configure monitoring.
+- Configure analytics.
+- Run final content approval.
+- Deploy production website.
+- Prepare documentation.
+- Train the ALTA team.
+
+---
+
+# 26. DEFINITION OF DONE
+
+The website is not complete simply because the homepage looks attractive.
+
+The completed product must include:
+
+- A fully functional corporate website.
+- Complete navigation and responsive pages.
+- Comprehensive company profile.
+- Detailed solutions catalogue.
+- Industry-specific solution pages.
+- AI and digital transformation section.
+- Technology partner ecosystem.
+- Projects and case studies.
+- News and insights.
+- GITEX 2026 landing page.
+- Functional contact and business inquiry forms.
+- CMS and administrative dashboard.
+- SEO implementation.
+- Analytics integration.
+- Security controls.
+- Performance optimization.
+- Privacy and legal pages.
+- Content migration.
+- Redirects.
+- Testing documentation.
+- Deployment instructions.
+- Source code and technical documentation.
+
+No dead buttons, nonfunctional forms, fake statistics, invented case studies or decorative controls that do nothing.
+
+All primary CTAs must lead somewhere meaningful.
+
+---
+
+# 27. FINAL CREATIVE DIRECTION
+
+The website must tell one coherent story:
+
+**ALTA Computec has spent years building trusted technology foundations. Now it is extending those foundations into a new era of enterprise intelligence, AI infrastructure and digital transformation.**
+
+The visitor should leave the website understanding five things:
+
+1. ALTA is an established technology company with a meaningful legacy.
+2. ALTA has broad enterprise technology and implementation capabilities.
+3. ALTA understands the needs of Ethiopian institutions and businesses.
+4. ALTA is building a serious end-to-end AI and digital transformation capability.
+5. ALTA is open to partnerships, collaboration and delivering solutions.
+
+The website must inspire confidence among international technology partners while remaining relevant to Ethiopian customers.
+
+Do not make it look like a startup that has abandoned its history.
+
+Do not make it look like a traditional hardware reseller that has simply added AI to its menu.
+
+Make it look like a mature technology company evolving into a trusted enterprise AI and digital transformation partner.
+
+**The final experience should be world-class, commercially compelling, technically credible, scalable and unmistakably ALTA COMPUTEC.**
+
+Begin by presenting the complete sitemap, visual direction, homepage concept and technical architecture. Then proceed to the actual implementation. Do not stop after producing a design mockup or static prototype. Deliver a working, maintainable and production-ready website.

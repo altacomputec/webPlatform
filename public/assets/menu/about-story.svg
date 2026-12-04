@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="384" viewBox="0 0 640 384" fill="none">
+  <defs>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="640" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071B33"/>
+      <stop offset="65%" stop-color="#102D4D"/>
+      <stop offset="100%" stop-color="#0874B4"/>
+    </linearGradient>
+    <linearGradient id="gLight" x1="0" y1="0" x2="640" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3F7FA"/>
+      <stop offset="100%" stop-color="#DCE8EF"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0874B4" stroke-opacity="0.18" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="384" fill="url(#gBlue)"/>
+  <rect width="640" height="384" fill="url(#grid)"/>
+  
+    <path d="M90 310 L210 110 L330 310" stroke="#0874B4" stroke-width="6" opacity="0.5"/>
+    <path d="M190 310 L310 110 L430 310" stroke="#93C579" stroke-width="4" opacity="0.85"/>
+    <rect x="80" y="250" width="480" height="3" fill="#0874B4" opacity="0.4"/>
+    <circle cx="140" cy="251" r="10" fill="#0874B4" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="280" cy="251" r="10" fill="#0874B4" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="420" cy="251" r="10" fill="#93C579" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="520" cy="251" r="12" fill="#93C579" stroke="#071B33" stroke-width="3"/>
+    <rect x="106" y="196" width="68" height="28" rx="6" fill="#102D4D" stroke="#0874B4"/>
+    <text x="140" y="215" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="700">1994</text>
+    <rect x="476" y="192" width="88" height="30" rx="6" fill="#93C579"/>
+    <text x="520" y="212" text-anchor="middle" fill="#071B33" font-family="sans-serif" font-size="14" font-weight="700">2026+</text>
+  
+</svg>

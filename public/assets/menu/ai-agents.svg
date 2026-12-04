@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="384" viewBox="0 0 640 384" fill="none">
+  <defs>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="640" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071B33"/>
+      <stop offset="65%" stop-color="#102D4D"/>
+      <stop offset="100%" stop-color="#0874B4"/>
+    </linearGradient>
+    <linearGradient id="gLight" x1="0" y1="0" x2="640" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3F7FA"/>
+      <stop offset="100%" stop-color="#DCE8EF"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0874B4" stroke-opacity="0.18" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="384" fill="url(#gBlue)"/>
+  <rect width="640" height="384" fill="url(#grid)"/>
+  
+    <rect x="64" y="148" width="134" height="86" rx="12" fill="#102D4D" stroke="#0874B4" stroke-width="2"/>
+    <text x="131" y="196" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="700">Trigger</text>
+    <path d="M204 191 L248 191" stroke="#93C579" stroke-width="4"/>
+    <rect x="252" y="134" width="142" height="114" rx="14" fill="#0874B4" stroke="#93C579" stroke-width="2.5"/>
+    <text x="323" y="185" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="15" font-weight="700">AI Agent</text>
+    <text x="323" y="208" text-anchor="middle" fill="#93C579" font-family="sans-serif" font-size="12">Human-Approved</text>
+    <path d="M400 191 L442 191" stroke="#93C579" stroke-width="4"/>
+    <rect x="446" y="148" width="134" height="86" rx="12" fill="#93C579"/>
+    <text x="513" y="196" text-anchor="middle" fill="#071B33" font-family="sans-serif" font-size="14" font-weight="700">Workflow</text>
+  
+</svg>

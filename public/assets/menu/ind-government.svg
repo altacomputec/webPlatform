@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="384" viewBox="0 0 640 384" fill="none">
+  <defs>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="640" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071B33"/>
+      <stop offset="65%" stop-color="#102D4D"/>
+      <stop offset="100%" stop-color="#0874B4"/>
+    </linearGradient>
+    <linearGradient id="gLight" x1="0" y1="0" x2="640" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3F7FA"/>
+      <stop offset="100%" stop-color="#DCE8EF"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0874B4" stroke-opacity="0.18" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="384" fill="url(#gBlue)"/>
+  <rect width="640" height="384" fill="url(#grid)"/>
+  
+    <polygon points="320,66 130,148 510,148" fill="#0874B4"/>
+    <rect x="150" y="156" width="340" height="18" fill="#93C579"/>
+    <rect x="172" y="184" width="34" height="106" rx="4" fill="#102D4D" stroke="#0874B4"/>
+    <rect x="242" y="184" width="34" height="106" rx="4" fill="#102D4D" stroke="#0874B4"/>
+    <rect x="312" y="184" width="34" height="106" rx="4" fill="#102D4D" stroke="#0874B4"/>
+    <rect x="382" y="184" width="34" height="106" rx="4" fill="#102D4D" stroke="#0874B4"/>
+    <rect x="452" y="184" width="34" height="106" rx="4" fill="#102D4D" stroke="#0874B4"/>
+    <rect x="130" y="298" width="380" height="22" rx="6" fill="#0874B4"/>
+  
+</svg>

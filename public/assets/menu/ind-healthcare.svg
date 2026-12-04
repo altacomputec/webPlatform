@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="384" viewBox="0 0 640 384" fill="none">
+  <defs>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="640" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071B33"/>
+      <stop offset="65%" stop-color="#102D4D"/>
+      <stop offset="100%" stop-color="#0874B4"/>
+    </linearGradient>
+    <linearGradient id="gLight" x1="0" y1="0" x2="640" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3F7FA"/>
+      <stop offset="100%" stop-color="#DCE8EF"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0874B4" stroke-opacity="0.1" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="384" fill="url(#gLight)"/>
+  <rect width="640" height="384" fill="url(#grid)"/>
+  
+    <rect x="190" y="66" width="260" height="252" rx="20" fill="#FFFFFF" stroke="#0874B4" stroke-width="2.5"/>
+    <rect x="294" y="114" width="52" height="156" rx="10" fill="#0874B4"/>
+    <rect x="242" y="166" width="156" height="52" rx="10" fill="#0874B4"/>
+    <path d="M120 264 L210 264 L240 218 L272 288 L302 240 L330 264 L520 264" stroke="#93C579" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  
+</svg>

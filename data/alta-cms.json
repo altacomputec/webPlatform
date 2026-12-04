@@ -1,0 +1,1944 @@
+{
+  "settings": {
+    "companyName": "ALTA Computec PLC",
+    "tagline": "From Technology Foundations to Intelligent Transformation.",
+    "hqAddress": "ALTA Building, Chad Street, Mexico Square, Addis Ababa, Ethiopia",
+    "poBox": "P.O. Box 12301, Addis Ababa, Ethiopia",
+    "email": "info@altacomputec.com",
+    "phones": [
+      "+251 115 531874",
+      "+251 115 512846"
+    ],
+    "website": "altacomputec.com",
+    "gitexHeadline": "Meet ALTA Computec at GITEX 2026 — Discover the Future of Enterprise Technology and AI Transformation.",
+    "gitexSubheadline": "Ethiopia’s established systems integrator extending proven banking and enterprise foundations into sovereign AI, governed data platforms, and regional delivery partnerships.",
+    "gitexLocationNote": "Executive briefings scheduled by appointment during GITEX Dubai 2026. Meeting venue details are confirmed directly upon booking.",
+    "visionProposed": "To be a leading technology and intelligent transformation partner, enabling organizations to build resilient, connected and AI-powered futures.",
+    "missionProposed": "To deliver trusted enterprise technology, infrastructure, data and AI solutions that accelerate innovation, improve organizational performance and strengthen local digital capabilities.",
+    "valuesProposed": [
+      "Integrity",
+      "Excellence",
+      "Innovation",
+      "Customer Partnership",
+      "Accountability",
+      "Continuous Learning",
+      "Responsible Technology"
+    ]
+  },
+  "stats": [
+    {
+      "id": "stat-established",
+      "value": "1994",
+      "label": "Established",
+      "footnote": "Company-stated establishment year (subject to formal corporate archive confirmation)",
+      "governance": "A",
+      "lastVerified": "2026-10-01"
+    },
+    {
+      "id": "stat-projects",
+      "value": "1,350",
+      "label": "Projects Delivered",
+      "footnote": "Published in ALTA Computec Digital Profile v2.0 (GITEX Dubai 2026)",
+      "governance": "A",
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "id": "stat-clients",
+      "value": "470+",
+      "label": "Clients Published",
+      "footnote": "Historical company-published indicator on altacomputec.com",
+      "governance": "A",
+      "lastVerified": "2026-10-01"
+    },
+    {
+      "id": "stat-professionals",
+      "value": "130+",
+      "label": "Professionals Published",
+      "footnote": "Historical company-published indicator on altacomputec.com",
+      "governance": "A",
+      "lastVerified": "2026-10-01"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "ms-1994",
+      "year": "1994",
+      "title": "Foundation of ALTA Computec in Ethiopia",
+      "description": "Company-stated establishment year, beginning decades of enterprise ICT delivery, systems integration, and local technical support across Ethiopia.",
+      "category": "Foundation",
+      "governance": "A"
+    },
+    {
+      "id": "ms-banking",
+      "year": "2000s–2020s",
+      "title": "Banking, Financial Technology & Prime Oracle Database Delivery",
+      "description": "Expanded mission-critical banking infrastructure, core and digital channel integration, ATM and payment systems, and Oracle Database services serving 10+ banks.",
+      "category": "Capability",
+      "governance": "A"
+    },
+    {
+      "id": "ms-ecosystem",
+      "year": "2010s–2025",
+      "title": "Global Technology Ecosystem & Enterprise Data Center Integration",
+      "description": "Built multi-vendor systems integration across enterprise compute, storage, networking, cybersecurity, power infrastructure, and applied banking data science training.",
+      "category": "Ecosystem",
+      "governance": "A"
+    },
+    {
+      "id": "ms-gitex-2026",
+      "year": "2026",
+      "title": "GITEX Dubai 2026 Partner Profile & ALTA AI Launch Framework",
+      "description": "Introducing ALTA AI as a dedicated capability unit connecting infrastructure foundations, 90-day data readiness, banking AI, sovereign AI infrastructure, and capability development.",
+      "category": "Strategic Direction",
+      "governance": "C"
+    },
+    {
+      "id": "ms-2027-2030",
+      "year": "2027–2030",
+      "title": "ALTA AI Strategic Horizon: Sovereign & Enterprise Intelligence",
+      "description": "Phased expansion into governed enterprise RAG, agentic workflow automation, in-country customer-controlled compute environments, and role-based AI Academy certification pathways.",
+      "category": "Strategic Direction",
+      "governance": "C"
+    }
+  ],
+  "solutions": [
+    {
+      "slug": "enterprise-infrastructure",
+      "order": "01",
+      "title": "Enterprise Infrastructure",
+      "shortDescription": "Servers, SAN/NAS and object storage, hyperconverged compute, virtualization, backup, and high-availability integration.",
+      "governance": "A",
+      "overview": "ALTA Computec architects, supplies, integrates, and supports resilient enterprise compute and storage environments engineered for mission-critical institutional continuity.",
+      "challenges": [
+        "Aging server estates creating unplanned downtime and maintenance risk for core operations.",
+        "Fragmented storage silos limiting data access, backup integrity, and workload scalability.",
+        "Lack of local lifecycle support and vendor warranty coordination inside Ethiopia."
+      ],
+      "approach": "We begin with workload sizing, operational risk profiling, and lifecycle TCO analysis rather than isolated hardware transactions—designing integrated compute, storage, virtualization, and recovery architectures.",
+      "capabilities": [
+        "Enterprise rack, tower, and modular server architectures",
+        "SAN, NAS, and scalable object storage infrastructure",
+        "Hyperconverged infrastructure (HCI) and server virtualization",
+        "High-availability clustering and business continuity",
+        "Automated backup, snapshot replication, and disaster recovery",
+        "Infrastructure health monitoring and hardware lifecycle integration"
+      ],
+      "architectureSteps": [
+        {
+          "stage": "Compute Tier",
+          "detail": "Redundant enterprise servers & virtualization hypervisors"
+        },
+        {
+          "stage": "Storage Fabric",
+          "detail": "Low-latency SAN/NAS pools & immutable backup targets"
+        },
+        {
+          "stage": "Resilience Layer",
+          "detail": "Multi-site disaster recovery & automated failover"
+        },
+        {
+          "stage": "Operations",
+          "detail": "Unified telemetry, preventive maintenance & SLA support"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Core Banking Compute Consolidation",
+          "sector": "Banking & Financial Services",
+          "description": "High-availability server and SAN clusters supporting continuous transaction processing."
+        },
+        {
+          "title": "Institutional Virtualization Modernization",
+          "sector": "Government & Public Sector",
+          "description": "Consolidating legacy departmental servers into governed hyperconverged environments."
+        }
+      ],
+      "ecosystemVendors": [
+        "Dell Technologies",
+        "HPE",
+        "Lenovo",
+        "IBM",
+        "Huawei"
+      ],
+      "methodology": [
+        {
+          "phase": "Discover",
+          "summary": "Workload inventory, IOPS benchmarking, and uptime requirements."
+        },
+        {
+          "phase": "Assess",
+          "summary": "Power, cooling, rack density, and failover gap analysis."
+        },
+        {
+          "phase": "Design",
+          "summary": "Validated BOM, virtualization topology, and migration runbook."
+        },
+        {
+          "phase": "Deliver",
+          "summary": "Racking, firmware baseline, cutover testing, and knowledge transfer."
+        },
+        {
+          "phase": "Operate",
+          "summary": "Preventive maintenance, warranty coordination, and SLA support."
+        }
+      ],
+      "expectedOutcomes": [
+        "Higher workload availability and predictable infrastructure performance.",
+        "Simplified administration across compute, storage, and backup tiers.",
+        "Clear upgrade pathway toward GPU-ready and AI-capable compute."
+      ],
+      "relatedIndustries": [
+        "banking-financial-services",
+        "government-public-sector",
+        "telecom-utilities"
+      ],
+      "relatedSolutions": [
+        "data-center-solutions",
+        "networking-cybersecurity",
+        "technical-support-managed-services"
+      ]
+    },
+    {
+      "slug": "data-center-solutions",
+      "order": "02",
+      "title": "Data Center Solutions",
+      "shortDescription": "Turnkey data center architecture, power & UPS, precision cooling, structured cabling, racks, and modernization.",
+      "governance": "A",
+      "overview": "From greenfield facility design to live data center modernization, ALTA delivers the physical, electrical, thermal, and compute foundations required by regulated institutions.",
+      "challenges": [
+        "Power instability and thermal bottlenecks threatening server reliability and equipment lifespan.",
+        "Legacy server rooms lacking structured cabling, physical security, and environmental monitoring.",
+        "Difficulty scaling rack density to accommodate modern virtualization and future AI compute."
+      ],
+      "approach": "We integrate physical facility engineering—power, UPS, cooling, racks, and structured cabling—with IT compute and storage teams under one accountable delivery model.",
+      "capabilities": [
+        "Data center architecture, layout planning, and modernization",
+        "Uninterruptible power supply (UPS) and power distribution systems",
+        "Precision cooling and airflow containment strategies",
+        "Enterprise server racks, structured fiber/copper cabling, and containment",
+        "Physical & environmental monitoring (temperature, humidity, power)",
+        "Disaster recovery site design and active-standby synchronization"
+      ],
+      "architectureSteps": [
+        {
+          "stage": "Power & Thermal",
+          "detail": "Redundant UPS, PDUs, and precision cooling"
+        },
+        {
+          "stage": "Physical Enclosure",
+          "detail": "High-density racks & structured fiber backbone"
+        },
+        {
+          "stage": "Compute & Storage",
+          "detail": "Converged servers, HCI, and enterprise arrays"
+        },
+        {
+          "stage": "Environmental Control",
+          "detail": "Continuous telemetry & disaster recovery readiness"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Primary & DR Data Center Pair",
+          "sector": "Banking & Financial Services",
+          "description": "Dual-site resilient infrastructure supporting institutional continuity mandates."
+        },
+        {
+          "title": "University Research & Campus Core",
+          "sector": "Education",
+          "description": "Centralized campus data center hosting academic systems and digital learning."
+        }
+      ],
+      "ecosystemVendors": [
+        "Vertiv",
+        "Eaton",
+        "IEWATT",
+        "Dell Technologies",
+        "HPE",
+        "Cisco"
+      ],
+      "methodology": [
+        {
+          "phase": "Discover",
+          "summary": "Site survey, electrical load profile, and growth forecast."
+        },
+        {
+          "phase": "Assess",
+          "summary": "Thermal, physical security, and single-point-of-failure review."
+        },
+        {
+          "phase": "Design",
+          "summary": "Integrated power, cooling, rack elevation, and cabling blueprint."
+        },
+        {
+          "phase": "Deliver",
+          "summary": "Civil/MEP coordination, installation, load testing, and commissioning."
+        },
+        {
+          "phase": "Operate",
+          "summary": "Scheduled preventive checks and lifecycle battery/cooling servicing."
+        }
+      ],
+      "expectedOutcomes": [
+        "Reduced risk of power- or heat-related service interruptions.",
+        "Clean, maintainable physical cabling and modular expansion capacity.",
+        "Facility readiness for higher-density enterprise and AI workloads."
+      ],
+      "relatedIndustries": [
+        "banking-financial-services",
+        "telecom-utilities",
+        "education"
+      ],
+      "relatedSolutions": [
+        "enterprise-infrastructure",
+        "networking-cybersecurity",
+        "ai-infrastructure"
+      ]
+    },
+    {
+      "slug": "networking-cybersecurity",
+      "order": "03",
+      "title": "Networking & Cybersecurity",
+      "shortDescription": "LAN/WAN, SD-WAN, next-generation firewalls, endpoint protection, secure access, and infrastructure resilience.",
+      "governance": "A",
+      "overview": "Secure, predictable connectivity across headquarters, branches, and hybrid environments—paired with layered defense controls and operational security awareness.",
+      "challenges": [
+        "Distributed branch networks experiencing latency, single points of failure, or inconsistent policies.",
+        "Expanding attack surfaces across endpoints, remote access, and institutional applications.",
+        "Gaps between security policy intent, monitoring visibility, and staff security awareness."
+      ],
+      "approach": "ALTA designs segmented enterprise networks with integrated perimeter, endpoint, and access controls—avoiding exaggerated security guarantees while enforcing practical defense-in-depth.",
+      "capabilities": [
+        "Campus LAN, core switching, and enterprise Wi-Fi architecture",
+        "WAN and SD-WAN branch connectivity optimization",
+        "Next-generation firewalls and network segmentation",
+        "Endpoint protection and unified threat management",
+        "Secure remote access and identity-aware network policies",
+        "Cybersecurity awareness programs and resilience assessments"
+      ],
+      "architectureSteps": [
+        {
+          "stage": "Edge & WAN",
+          "detail": "Redundant SD-WAN links & perimeter firewall inspection"
+        },
+        {
+          "stage": "Core & Access",
+          "detail": "Segmented VLANs, core switching & secure wireless"
+        },
+        {
+          "stage": "Endpoint & Identity",
+          "detail": "Managed endpoint defense & controlled remote access"
+        },
+        {
+          "stage": "Visibility",
+          "detail": "Centralized log correlation & incident response readiness"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Multi-Branch Financial Network",
+          "sector": "Banking & Financial Services",
+          "description": "Resilient SD-WAN and segmented branch security for high-uptime transactions."
+        },
+        {
+          "title": "Ministry Campus Segmentation",
+          "sector": "Government & Public Sector",
+          "description": "Isolating sensitive institutional databases from general user access zones."
+        }
+      ],
+      "ecosystemVendors": [
+        "Cisco",
+        "Fortinet",
+        "Kaspersky",
+        "Symantec"
+      ],
+      "methodology": [
+        {
+          "phase": "Discover",
+          "summary": "Topology mapping, traffic profiling, and branch criticality."
+        },
+        {
+          "phase": "Assess",
+          "summary": "Firewall rule review, segmentation gaps, and endpoint posture."
+        },
+        {
+          "phase": "Design",
+          "summary": "Segmented architecture, HA routing, and policy framework."
+        },
+        {
+          "phase": "Deliver",
+          "summary": "Phased cutover with zero unscheduled branch disruption."
+        },
+        {
+          "phase": "Operate",
+          "summary": "Patch cadence, configuration backup, and security awareness training."
+        }
+      ],
+      "expectedOutcomes": [
+        "Improved branch connectivity reliability and deterministic traffic prioritization.",
+        "Reduced lateral movement exposure through clean network segmentation.",
+        "Stronger institutional readiness through practical cybersecurity awareness."
+      ],
+      "relatedIndustries": [
+        "banking-financial-services",
+        "government-public-sector",
+        "healthcare"
+      ],
+      "relatedSolutions": [
+        "enterprise-infrastructure",
+        "data-center-solutions",
+        "technical-support-managed-services"
+      ]
+    },
+    {
+      "slug": "enterprise-software",
+      "order": "04",
+      "title": "Enterprise Software & Platforms",
+      "shortDescription": "Oracle Database systems, business intelligence, data warehousing, enterprise integration, and workflow modernization.",
+      "governance": "A",
+      "overview": "ALTA helps institutions license, architect, implement, and modernize core database platforms, business intelligence systems, and integrated enterprise applications.",
+      "challenges": [
+        "Siloed line-of-business software creating manual reconciliation and delayed executive reporting.",
+        "Under-optimized database licensing and performance bottlenecks under growing transaction volume.",
+        "Lack of structured data warehousing to support analytics and future AI adoption."
+      ],
+      "approach": "Drawing on deep Oracle Database and enterprise software delivery experience, we connect transactional systems with governed data integration, warehousing, and reporting.",
+      "capabilities": [
+        "Enterprise database architecture, tuning, and lifecycle management",
+        "Software licensing advisory and compliant deployment",
+        "Data warehousing, ETL pipelines, and semantic data integration",
+        "Executive business intelligence and operational reporting platforms",
+        "Workflow automation and institutional application modernization",
+        "API and middleware integration across legacy and modern systems"
+      ],
+      "architectureSteps": [
+        {
+          "stage": "Source Systems",
+          "detail": "Core applications, ERP, and institutional databases"
+        },
+        {
+          "stage": "Integration Layer",
+          "detail": "Governed ETL pipelines & structured data models"
+        },
+        {
+          "stage": "Analytics Warehouse",
+          "detail": "Enterprise BI, regulatory reporting & KPI dashboards"
+        },
+        {
+          "stage": "AI Readiness Bridge",
+          "detail": "Clean, cataloged data prepared for enterprise AI"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Enterprise Database Consolidation & BI",
+          "sector": "Banking & Financial Services",
+          "description": "High-integrity Oracle Database deployment paired with executive analytics."
+        },
+        {
+          "title": "Programme Monitoring & Reporting",
+          "sector": "NGOs & Development Partners",
+          "description": "Unified data warehousing aggregating field operations into auditable dashboards."
+        }
+      ],
+      "ecosystemVendors": [
+        "Oracle",
+        "Microsoft",
+        "Qlik",
+        "SAS"
+      ],
+      "methodology": [
+        {
+          "phase": "Discover",
+          "summary": "Application portfolio audit and licensing compliance review."
+        },
+        {
+          "phase": "Assess",
+          "summary": "Database performance diagnostics and data-flow mapping."
+        },
+        {
+          "phase": "Design",
+          "summary": "Target schema, integration standards, and BI model design."
+        },
+        {
+          "phase": "Deliver",
+          "summary": "Migration, tuning, dashboard rollout, and user enablement."
+        },
+        {
+          "phase": "Operate",
+          "summary": "Database health monitoring, patching, and quarterly optimization."
+        }
+      ],
+      "expectedOutcomes": [
+        "Faster, more trustworthy executive reporting across departments.",
+        "Optimized software licensing and predictable database performance.",
+        "A structured data foundation ready for advanced analytics and AI."
+      ],
+      "relatedIndustries": [
+        "banking-financial-services",
+        "ngos-development",
+        "smes-enterprises"
+      ],
+      "relatedSolutions": [
+        "banking-financial-technology",
+        "consultancy-advisory",
+        "ai-data-readiness"
+      ]
+    },
+    {
+      "slug": "banking-financial-technology",
+      "order": "05",
+      "title": "Banking & Financial Technology",
+      "shortDescription": "Core and digital banking, payments, POS, ATM operations, cash forecasting, AML, fraud analytics, and insurance platforms.",
+      "governance": "A",
+      "overview": "A flagship domain for ALTA Computec. Serving 10+ banks as a prime Oracle Database partner, ALTA addresses critical financial operations, transaction channels, risk workflows, and compliance visibility.",
+      "challenges": [
+        "High transaction growth straining legacy core banking and ATM switching environments.",
+        "Cash-management blind spots across distributed ATM and branch networks.",
+        "Increasing regulatory expectations around AML, suspicious-activity alerting, and fraud prevention."
+      ],
+      "approach": "We combine resilient infrastructure, Oracle database stewardship, specialized banking ecosystems, and applied analytics so financial institutions modernize without compromising service continuity.",
+      "capabilities": [
+        "Core banking platforms and digital customer engagement channels",
+        "POS, switching, payment integration, and self-service environments",
+        "ATM monitoring, cash management, and cash-demand forecasting",
+        "Risk management, AML capability, and suspicious-activity analytics",
+        "Fraud detection and anomaly alerting workflows (human-authorized)",
+        "Insurance management: policy, underwriting, claims, and pension workflows"
+      ],
+      "architectureSteps": [
+        {
+          "stage": "Channels & Edge",
+          "detail": "Mobile, web, POS, and ATM self-service touchpoints"
+        },
+        {
+          "stage": "Transaction Core",
+          "detail": "Core banking, payment switching & Oracle Database tier"
+        },
+        {
+          "stage": "Risk & Compliance",
+          "detail": "AML screening, fraud alerts & operational monitoring"
+        },
+        {
+          "stage": "Banking Intelligence",
+          "detail": "Customer analytics, cash forecasting & private AI"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Integrated ATM Monitoring & Cash Forecasting",
+          "sector": "Commercial Banking",
+          "description": "Improving self-service uptime and reducing idle cash across branch networks."
+        },
+        {
+          "title": "AML & Fraud Analytics Augmentation",
+          "sector": "Financial Institutions",
+          "description": "Prioritizing suspicious-activity alerts for compliance analyst review."
+        }
+      ],
+      "ecosystemVendors": [
+        "Oracle",
+        "Diebold Nixdorf",
+        "Cashpilot",
+        "Backbase",
+        "Smart",
+        "BPC",
+        "SAS"
+      ],
+      "methodology": [
+        {
+          "phase": "Discover",
+          "summary": "Channel volume review, SLA targets, and regulatory mapping."
+        },
+        {
+          "phase": "Assess",
+          "summary": "Core database, switching latency, and data quality inspection."
+        },
+        {
+          "phase": "Design",
+          "summary": "Resilient banking architecture with staged cutover controls."
+        },
+        {
+          "phase": "Deliver",
+          "summary": "Parallel testing, reconciliation verification, and team training."
+        },
+        {
+          "phase": "Operate",
+          "summary": "Dedicated financial-sector support and continuous optimization."
+        }
+      ],
+      "expectedOutcomes": [
+        "Clearer visibility across digital channels, POS, and ATM cash operations.",
+        "Stronger AML and fraud investigation workflows with governed audit trails.",
+        "A trusted institutional data foundation ready for Oracle AI and private banking AI."
+      ],
+      "relatedIndustries": [
+        "banking-financial-services"
+      ],
+      "relatedSolutions": [
+        "enterprise-software",
+        "enterprise-infrastructure",
+        "alta-ai-banking"
+      ]
+    },
+    {
+      "slug": "digital-workplace-collaboration",
+      "order": "06",
+      "title": "Digital Workplace & Collaboration",
+      "shortDescription": "End-user computing, enterprise printing and scanning, smart displays, digital signage, and AV conferencing.",
+      "governance": "A",
+      "overview": "Modernize institutional productivity and executive collaboration with reliable end-user devices, managed print/document workflows, and room-scale audio-visual systems.",
+      "challenges": [
+        "Unmanaged printing and paper bottlenecks slowing document-intensive workflows.",
+        "Inconsistent meeting room AV quality across headquarters and regional offices.",
+        "High support overhead from unstandardized end-user hardware fleets."
+      ],
+      "approach": "We standardize workplace hardware, integrate document capture with digital archives, and deploy reliable conference and signage ecosystems backed by local warranty support.",
+      "capabilities": [
+        "Enterprise end-user computing fleet standardization",
+        "Managed printing, high-speed scanning, and document capture",
+        "Interactive smart displays and institutional digital signage",
+        "Audio/video collaboration and boardroom conferencing systems",
+        "Document workflow digitization and archival integration"
+      ],
+      "architectureSteps": [
+        {
+          "stage": "User Endpoints",
+          "detail": "Standardized laptops, desktops, and peripherals"
+        },
+        {
+          "stage": "Document Capture",
+          "detail": "High-speed scanning & secure print release"
+        },
+        {
+          "stage": "Collaboration Rooms",
+          "detail": "Smart displays & enterprise video conferencing"
+        },
+        {
+          "stage": "Fleet Support",
+          "detail": "Warranty coordination & onsite break-fix services"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Executive Boardroom & Hybrid Briefing Center",
+          "sector": "Enterprise & Government",
+          "description": "Acoustic-ready AV conferencing and interactive display integration."
+        },
+        {
+          "title": "Branch Document Digitization",
+          "sector": "Banking & Healthcare",
+          "description": "High-volume KYC and patient-record scanning feeding centralized archives."
+        }
+      ],
+      "ecosystemVendors": [
+        "SHARP",
+        "Jabra",
+        "Poly",
+        "Epson",
+        "Zebra",
+        "Adobe",
+        "Autodesk"
+      ],
+      "methodology": [
+        {
+          "phase": "Discover",
+          "summary": "User persona profiling, print volume audit, and room survey."
+        },
+        {
+          "phase": "Assess",
+          "summary": "Bandwidth, acoustic, and fleet standardization review."
+        },
+        {
+          "phase": "Design",
+          "summary": "Standardized endpoint and room AV specifications."
+        },
+        {
+          "phase": "Deliver",
+          "summary": "Deployment, driver/policy rollout, and user orientation."
+        },
+        {
+          "phase": "Operate",
+          "summary": "Consumables management, warranty service, and lifecycle refresh."
+        }
+      ],
+      "expectedOutcomes": [
+        "Lower document handling friction and faster digital record capture.",
+        "Dependable hybrid executive and institutional meetings.",
+        "Predictable fleet lifecycle costs with local warranty coordination."
+      ],
+      "relatedIndustries": [
+        "education",
+        "smes-enterprises",
+        "government-public-sector"
+      ],
+      "relatedSolutions": [
+        "technical-support-managed-services",
+        "enterprise-software"
+      ]
+    },
+    {
+      "slug": "technical-support-managed-services",
+      "order": "07",
+      "title": "Technical Support & Managed Services",
+      "shortDescription": "Installation, migration, SLA-based onsite and remote support, preventive maintenance, and vendor warranty coordination.",
+      "governance": "A",
+      "overview": "Technology value depends on continuous operational reliability. ALTA provides structured lifecycle delivery—from installation and migration to SLA-backed support and local knowledge transfer.",
+      "challenges": [
+        "Internal IT teams stretched thin by day-to-day troubleshooting and firmware maintenance.",
+        "Complex multi-vendor escalations delaying resolution during critical incidents.",
+        "Lack of structured preventive maintenance schedules and configuration documentation."
+      ],
+      "approach": "One accountable local partner combining certified engineering talent, structured SLA tiers, proactive preventive checks, and direct OEM warranty coordination.",
+      "capabilities": [
+        "Turnkey installation, commissioning, and workload migration",
+        "SLA-based onsite and remote technical support",
+        "Scheduled preventive maintenance and health audits",
+        "Multi-vendor troubleshooting and root-cause diagnostics",
+        "OEM warranty coordination and spare-parts logistics",
+        "Managed infrastructure monitoring and knowledge transfer"
+      ],
+      "architectureSteps": [
+        {
+          "stage": "Onboarding",
+          "detail": "Asset baseline, documentation & SLA definition"
+        },
+        {
+          "stage": "Monitoring",
+          "detail": "Proactive health checks & threshold alerting"
+        },
+        {
+          "stage": "Incident Desk",
+          "detail": "Remote triage, onsite dispatch & OEM escalation"
+        },
+        {
+          "stage": "Continuity",
+          "detail": "Preventive maintenance & quarterly service reviews"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Mission-Critical Infrastructure SLA",
+          "sector": "Banking & Financial Services",
+          "description": "Guaranteed response windows and preventive maintenance across data centers."
+        },
+        {
+          "title": "Multi-Site Campus & NGO Support",
+          "sector": "Education & Development",
+          "description": "Coordinated hardware warranty and scheduled onsite technical visits."
+        }
+      ],
+      "ecosystemVendors": [
+        "Dell Technologies",
+        "Oracle",
+        "Cisco",
+        "Fortinet",
+        "HPE",
+        "Lenovo"
+      ],
+      "methodology": [
+        {
+          "phase": "Discover",
+          "summary": "Inventory audit and criticality tier classification."
+        },
+        {
+          "phase": "Assess",
+          "summary": "Baseline stability check and escalation gap analysis."
+        },
+        {
+          "phase": "Design",
+          "summary": "Tailored SLA matrix, spares plan, and communication protocol."
+        },
+        {
+          "phase": "Deliver",
+          "summary": "Service desk onboarding and runbook handover."
+        },
+        {
+          "phase": "Operate",
+          "summary": "Continuous SLA delivery, reporting, and skill transfer."
+        }
+      ],
+      "expectedOutcomes": [
+        "Faster incident resolution with single-point multi-vendor accountability.",
+        "Extended asset reliability through disciplined preventive maintenance.",
+        "Internal IT teams freed to focus on strategic initiatives."
+      ],
+      "relatedIndustries": [
+        "banking-financial-services",
+        "telecom-utilities",
+        "smes-enterprises"
+      ],
+      "relatedSolutions": [
+        "enterprise-infrastructure",
+        "data-center-solutions",
+        "consultancy-advisory"
+      ]
+    },
+    {
+      "slug": "consultancy-advisory",
+      "order": "08",
+      "title": "Consultancy, Advisory & AI Readiness",
+      "shortDescription": "Enterprise technology assessments, solution architecture, transformation roadmaps, and the proposed 90-Day Data Readiness Sprint.",
+      "governance": "B",
+      "overview": "We start with an institution’s operational priorities, risk profile, and desired outcomes—not a product catalogue. Our advisory practice spans infrastructure modernization through AI readiness roadmaps.",
+      "challenges": [
+        "Uncoordinated technology investments creating architectural sprawl and duplicated spend.",
+        "Executive pressure to adopt AI without validated data quality, governance, or business cases.",
+        "Procurement specifications misaligned with long-term scalability and local supportability."
+      ],
+      "approach": "Business-led architecture advisory grounded in practical delivery realities in Ethiopia—ensuring every roadmap is staged against validated demand and measurable institutional value.",
+      "capabilities": [
+        "Enterprise technology and infrastructure maturity assessments",
+        "Solution architecture and multi-year modernization roadmaps",
+        "Vendor-neutral procurement advisory and specification design",
+        "Cloud, hybrid, and on-premises workload placement strategy",
+        "90-Day Data Readiness Sprint & AI opportunity prioritization (Proposed / Category C)",
+        "Applied technical training and role-based capability development"
+      ],
+      "architectureSteps": [
+        {
+          "stage": "Discover",
+          "detail": "Executive alignment & operational challenge definition"
+        },
+        {
+          "stage": "Assess",
+          "detail": "Infrastructure, data quality, security & process audit"
+        },
+        {
+          "stage": "Design",
+          "detail": "Target architecture, staged roadmap & costed business case"
+        },
+        {
+          "stage": "Enable",
+          "detail": "Pilot definition, governance charter & capability plan"
+        }
+      ],
+      "useCases": [
+        {
+          "title": "90-Day Data Readiness Sprint",
+          "sector": "Banking & Enterprise",
+          "description": "Assessing data maturity and governance before committing capital to AI models."
+        },
+        {
+          "title": "Hybrid Infrastructure Modernization Strategy",
+          "sector": "Government & Telecom",
+          "description": "Evaluating on-premises, sovereign, and cloud workload placement trade-offs."
+        }
+      ],
+      "ecosystemVendors": [
+        "Oracle",
+        "Dell Technologies",
+        "Microsoft",
+        "Qlik",
+        "SAS"
+      ],
+      "methodology": [
+        {
+          "phase": "Discover",
+          "summary": "Executive interviews and operational priority framing."
+        },
+        {
+          "phase": "Assess",
+          "summary": "Technical, data, and governance diagnostic workshops."
+        },
+        {
+          "phase": "Design",
+          "summary": "Costed, phased roadmap with clear success measures."
+        },
+        {
+          "phase": "Deliver",
+          "summary": "Pilot scoping and procurement-ready architectural specs."
+        },
+        {
+          "phase": "Operate",
+          "summary": "Quarterly architecture governance and capability coaching."
+        }
+      ],
+      "expectedOutcomes": [
+        "Defensible, staged technology roadmaps aligned with executive priorities.",
+        "Reduced risk of premature AI or hardware investment.",
+        "Clear commercial and architectural blueprints ready for execution."
+      ],
+      "relatedIndustries": [
+        "banking-financial-services",
+        "government-public-sector",
+        "telecom-utilities"
+      ],
+      "relatedSolutions": [
+        "enterprise-infrastructure",
+        "enterprise-software",
+        "technical-support-managed-services"
+      ]
+    }
+  ],
+  "industries": [
+    {
+      "slug": "banking-financial-services",
+      "title": "Banking & Financial Services",
+      "summary": "Resilient core infrastructure, Oracle Database stewardship, digital channels, ATM/payment operations, AML/fraud analytics, and private banking AI.",
+      "governance": "A",
+      "challenges": [
+        "Maintaining continuous availability across core banking, mobile channels, POS, and ATM networks.",
+        "Forecasting cash demand and minimizing self-service downtime across wide branch footprints.",
+        "Detecting fraud and AML anomalies while ensuring human compliance oversight and data privacy."
+      ],
+      "solutions": [
+        "High-availability compute, SAN storage, and active-standby data centers",
+        "Prime Oracle Database delivery and banking platform integration",
+        "ATM monitoring, cash-demand forecasting, POS switching, and payment channels",
+        "Oracle AI for finance & private AI models for KYC, trade finance, and fraud support (Category C)"
+      ],
+      "useCases": [
+        "Real-time ATM fleet monitoring and cash replenishment forecasting",
+        "Suspicious-activity analytics supporting AML investigation teams",
+        "Private KYC and trade-finance document processing assistants (decision-support)"
+      ],
+      "architectureNote": "ALTA distinguishes decision-support analytics and AI alerting from regulated credit, compliance, or transaction authorizations, which remain strictly under human and institutional control.",
+      "governanceNotice": "Specific outcomes depend on selected solution, integration scope, data quality, and operating environment."
+    },
+    {
+      "slug": "government-public-sector",
+      "title": "Government & Public Institutions",
+      "summary": "Secure infrastructure, data integration platforms, citizen-service modernization, institutional knowledge systems, and sovereign AI readiness.",
+      "governance": "A",
+      "challenges": [
+        "Fragmented departmental records limiting cross-agency service delivery and planning.",
+        "Strict national sovereignty, access control, and auditability expectations for public data.",
+        "Modernizing legacy infrastructure without disrupting essential citizen services."
+      ],
+      "solutions": [
+        "Data center modernization, network segmentation, and endpoint security",
+        "Enterprise data integration and institutional knowledge repositories",
+        "Citizen-service digital workflow platforms and document digitization",
+        "Sovereign, customer-controlled AI environments aligned with regulatory validation (Category C)"
+      ],
+      "useCases": [
+        "Unified institutional document search and policy retrieval assistants",
+        "Resilient ministerial data center and disaster recovery infrastructure",
+        "Citizen-service portal modernization with governed access controls"
+      ],
+      "architectureNote": "In-country hosting and sovereign AI architectures are designed to align with institutional control requirements and are validated against applicable legal and regulatory mandates per engagement."
+    },
+    {
+      "slug": "healthcare",
+      "title": "Healthcare & Life Sciences",
+      "summary": "Reliable hospital infrastructure, health information data integration, operational analytics, secure patient-record environments, and responsible administrative AI.",
+      "governance": "B",
+      "challenges": [
+        "Disconnected clinical and administrative systems creating incomplete operational visibility.",
+        "Heightened sensitivity around patient privacy, system uptime, and access auditing.",
+        "Manual administrative reporting consuming clinical leadership capacity."
+      ],
+      "solutions": [
+        "Resilient hospital data center, backup, and secure campus networking",
+        "Interoperable health data platforms and operational analytics dashboards",
+        "Document digitization and role-based access control",
+        "Administrative workflow automation and non-clinical knowledge assistants (Category C)"
+      ],
+      "useCases": [
+        "Hospital resource utilization and supply-chain operational dashboards",
+        "Secure archival and retrieval of digitized institutional records",
+        "Applied AI training for healthcare operations and analytics teams"
+      ],
+      "architectureNote": "ALTA focuses on infrastructure, data platforms, operational analytics, and administrative workflows; no unvalidated clinical diagnostic claims are made."
+    },
+    {
+      "slug": "education",
+      "title": "Education & Research",
+      "summary": "Campus data centers, education management information systems, digital learning platforms, research compute, and AI capacity building.",
+      "governance": "A",
+      "challenges": [
+        "Supporting growing student, faculty, and research workloads across distributed campuses.",
+        "Bridging institutional data silos across admissions, registrar, and academic analytics.",
+        "Building practical local AI and data-science capability for faculty and graduates."
+      ],
+      "solutions": [
+        "Campus networking, high-availability servers, and smart classroom collaboration",
+        "Institutional data platforms and education management analytics",
+        "GPU-ready research infrastructure where scoped and funded (Category C)",
+        "ALTA AI Academy modules and applied technical training pathways"
+      ],
+      "useCases": [
+        "Modernized university core network and centralized digital learning infrastructure",
+        "Institutional knowledge repositories for research and administration",
+        "Faculty and technical staff enablement in data engineering and applied AI"
+      ],
+      "architectureNote": "Combines proven campus ICT delivery with structured academic and institutional capacity building."
+    },
+    {
+      "slug": "telecom-utilities",
+      "title": "Telecommunications & Utilities",
+      "summary": "High-density data center modernization, hybrid infrastructure, network security, operational analytics, and predictive maintenance readiness.",
+      "governance": "B",
+      "challenges": [
+        "Managing vast distributed infrastructure assets with strict uptime and power resilience needs.",
+        "Defending critical operational networks against evolving cyber threats.",
+        "Consolidating telemetry and operational logs into actionable maintenance insights."
+      ],
+      "solutions": [
+        "Enterprise compute, storage, power/UPS, and thermal data center engineering",
+        "SD-WAN, core routing/switching, and layered network cybersecurity",
+        "Data warehousing and operational BI pipelines",
+        "Predictive maintenance analytics and enterprise AI assistants (Category C)"
+      ],
+      "useCases": [
+        "Grid and network asset health telemetry aggregation",
+        "High-availability enterprise billing and customer operations infrastructure",
+        "Automated field-service knowledge lookup for operations engineers"
+      ],
+      "architectureNote": "Staged from resilient physical and network foundations up to predictive operational intelligence."
+    },
+    {
+      "slug": "ngos-development",
+      "title": "NGOs & Development Partners",
+      "summary": "Programme information systems, monitoring & evaluation (M&E) analytics, secure collaboration, and organizational knowledge platforms.",
+      "governance": "A",
+      "challenges": [
+        "Consolidating multi-region programme data for donor reporting and M&E transparency.",
+        "Equipping dispersed field and headquarters teams with reliable connectivity and workplace tools.",
+        "Preserving institutional memory across multi-year programme cycles."
+      ],
+      "solutions": [
+        "Workplace computing, secure networking, and resilient backup systems",
+        "M&E data integration pipelines and executive impact dashboards",
+        "Enterprise search and organizational knowledge assistants (Category C)",
+        "Capacity building and data literacy training for programme staff"
+      ],
+      "useCases": [
+        "Automated programme reporting consolidation across regional offices",
+        "Private retrieval assistants over approved policy and evaluation archives",
+        "Secure hybrid collaboration infrastructure for country offices"
+      ],
+      "architectureNote": "Designed for transparent reporting, institutional knowledge continuity, and cost-effective local supportability."
+    },
+    {
+      "slug": "smes-enterprises",
+      "title": "SMEs & General Enterprises",
+      "summary": "Right-sized infrastructure, cloud and hybrid advisory, cybersecurity, business intelligence, and practical workflow modernization.",
+      "governance": "A",
+      "challenges": [
+        "Balancing enterprise-grade reliability and security with pragmatic capital budgets.",
+        "Replacing spreadsheet-heavy reporting and manual approvals with integrated workflows.",
+        "Securing reliable local technical support without building a large internal IT department."
+      ],
+      "solutions": [
+        "Right-sized servers, storage, networking, and endpoint protection",
+        "Enterprise software licensing, BI dashboards, and document management",
+        "SLA-based managed services and preventive maintenance",
+        "Practical workflow automation and enterprise AI assistants (Category C)"
+      ],
+      "useCases": [
+        "Unified financial and inventory reporting dashboards",
+        "Managed IT infrastructure and endpoint security for growing enterprises",
+        "Document intelligence automating invoice and contract processing"
+      ],
+      "architectureNote": "Modular deployment ensures growing Ethiopian enterprises adopt only what delivers measurable operational value."
+    },
+    {
+      "slug": "manufacturing",
+      "title": "Manufacturing & Industrial Operations",
+      "summary": "Resilient plant and corporate infrastructure, ERP database stewardship, industrial network segmentation, power protection, and operational analytics.",
+      "governance": "B",
+      "challenges": [
+        "Connecting factory-floor operational continuity with centralized finance, inventory, and supply-chain systems.",
+        "Protecting production networks, industrial endpoints, and power-sensitive data rooms against downtime.",
+        "Consolidating multi-site production, quality, and maintenance logs for operational planning."
+      ],
+      "solutions": [
+        "Enterprise servers, storage, industrial UPS/power continuity, and facility infrastructure",
+        "Segmented plant-to-HQ networking, firewalling, and cybersecurity defense",
+        "Oracle database, ERP foundation stewardship, and supply-chain BI dashboards",
+        "Predictive maintenance readiness and quality-analytics assistants (Category C)"
+      ],
+      "useCases": [
+        "Integrated ERP and warehouse inventory visibility across production facilities",
+        "High-availability edge and headquarters backup & disaster recovery architecture",
+        "Equipment telemetry aggregation supporting scheduled preventive maintenance"
+      ],
+      "architectureNote": "Grounds industrial digital transformation in resilient power, segmented networking, and reliable ERP data pipelines before applying predictive analytics."
+    }
+  ],
+  "partners": [
+    {
+      "id": "p-oracle",
+      "name": "Oracle",
+      "category": "Cloud and Enterprise Software",
+      "relationshipStatus": "Prime Oracle Database Partner (serving 10+ banks)",
+      "governance": "A",
+      "description": "Core enterprise database, high-availability data management, and strategic pathway toward Oracle AI Database 26ai, Generative AI, and Agent Studio capabilities where workloads reside on Oracle.",
+      "relatedSolutions": [
+        "enterprise-software",
+        "banking-financial-technology",
+        "consultancy-advisory"
+      ],
+      "relatedIndustries": [
+        "banking-financial-services",
+        "government-public-sector",
+        "telecom-utilities"
+      ],
+      "websiteUrl": "https://www.oracle.com"
+    },
+    {
+      "id": "p-dell",
+      "name": "Dell Technologies",
+      "category": "Infrastructure",
+      "relationshipStatus": "Dell Platinum Partner (published profile)",
+      "governance": "A",
+      "description": "Enterprise servers, storage, hyperconverged infrastructure, and strategic alignment with Dell AI Factory products and services for customer-controlled compute.",
+      "relatedSolutions": [
+        "enterprise-infrastructure",
+        "data-center-solutions",
+        "consultancy-advisory"
+      ],
+      "relatedIndustries": [
+        "banking-financial-services",
+        "government-public-sector",
+        "education"
+      ],
+      "websiteUrl": "https://www.dell.com"
+    },
+    {
+      "id": "p-alibaba",
+      "name": "Alibaba Cloud",
+      "category": "Cloud and Enterprise Software",
+      "relationshipStatus": "Alibaba Partner (published profile)",
+      "governance": "A",
+      "description": "Cloud ecosystem collaboration supporting hybrid and regional cloud architectures.",
+      "relatedSolutions": [
+        "enterprise-software",
+        "consultancy-advisory"
+      ],
+      "relatedIndustries": [
+        "smes-enterprises",
+        "telecom-utilities"
+      ],
+      "websiteUrl": "https://www.alibabacloud.com"
+    },
+    {
+      "id": "p-hpe",
+      "name": "HPE",
+      "category": "Infrastructure",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Enterprise compute, storage, and hybrid infrastructure portfolio.",
+      "relatedSolutions": [
+        "enterprise-infrastructure",
+        "data-center-solutions"
+      ],
+      "relatedIndustries": [
+        "banking-financial-services",
+        "telecom-utilities"
+      ],
+      "websiteUrl": "https://www.hpe.com"
+    },
+    {
+      "id": "p-lenovo",
+      "name": "Lenovo",
+      "category": "Infrastructure",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Data center servers, storage, and enterprise workplace computing systems.",
+      "relatedSolutions": [
+        "enterprise-infrastructure",
+        "digital-workplace-collaboration"
+      ],
+      "relatedIndustries": [
+        "education",
+        "smes-enterprises"
+      ],
+      "websiteUrl": "https://www.lenovo.com"
+    },
+    {
+      "id": "p-ibm",
+      "name": "IBM",
+      "category": "Infrastructure",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Enterprise systems, storage, and mission-critical institutional infrastructure.",
+      "relatedSolutions": [
+        "enterprise-infrastructure",
+        "enterprise-software"
+      ],
+      "relatedIndustries": [
+        "banking-financial-services",
+        "government-public-sector"
+      ],
+      "websiteUrl": "https://www.ibm.com"
+    },
+    {
+      "id": "p-huawei",
+      "name": "Huawei",
+      "category": "Infrastructure",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "ICT infrastructure, networking, and enterprise data center hardware.",
+      "relatedSolutions": [
+        "enterprise-infrastructure",
+        "data-center-solutions"
+      ],
+      "relatedIndustries": [
+        "telecom-utilities",
+        "government-public-sector"
+      ],
+      "websiteUrl": "https://e.huawei.com"
+    },
+    {
+      "id": "p-microsoft",
+      "name": "Microsoft",
+      "category": "Cloud and Enterprise Software",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Enterprise productivity, identity, database, and hybrid cloud platforms.",
+      "relatedSolutions": [
+        "enterprise-software",
+        "digital-workplace-collaboration"
+      ],
+      "relatedIndustries": [
+        "smes-enterprises",
+        "ngos-development",
+        "education"
+      ],
+      "websiteUrl": "https://www.microsoft.com"
+    },
+    {
+      "id": "p-cisco",
+      "name": "Cisco",
+      "category": "Networking",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Enterprise switching, routing, SD-WAN, collaboration, and network security.",
+      "relatedSolutions": [
+        "networking-cybersecurity",
+        "data-center-solutions"
+      ],
+      "relatedIndustries": [
+        "banking-financial-services",
+        "telecom-utilities",
+        "government-public-sector"
+      ],
+      "websiteUrl": "https://www.cisco.com"
+    },
+    {
+      "id": "p-fortinet",
+      "name": "Fortinet",
+      "category": "Cybersecurity",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Next-generation firewalls, SD-WAN security, and network protection.",
+      "relatedSolutions": [
+        "networking-cybersecurity"
+      ],
+      "relatedIndustries": [
+        "banking-financial-services",
+        "government-public-sector"
+      ],
+      "websiteUrl": "https://www.fortinet.com"
+    },
+    {
+      "id": "p-kaspersky",
+      "name": "Kaspersky",
+      "category": "Cybersecurity",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Endpoint security and institutional threat protection.",
+      "relatedSolutions": [
+        "networking-cybersecurity"
+      ],
+      "relatedIndustries": [
+        "smes-enterprises",
+        "education"
+      ],
+      "websiteUrl": "https://www.kaspersky.com"
+    },
+    {
+      "id": "p-symantec",
+      "name": "Symantec",
+      "category": "Cybersecurity",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Enterprise endpoint and information protection technologies.",
+      "relatedSolutions": [
+        "networking-cybersecurity"
+      ],
+      "relatedIndustries": [
+        "banking-financial-services",
+        "smes-enterprises"
+      ],
+      "websiteUrl": "https://www.broadcom.com"
+    },
+    {
+      "id": "p-qlik",
+      "name": "Qlik",
+      "category": "Data and Analytics",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Data integration, real-time replication, and visual business intelligence.",
+      "relatedSolutions": [
+        "enterprise-software",
+        "consultancy-advisory"
+      ],
+      "relatedIndustries": [
+        "banking-financial-services",
+        "ngos-development"
+      ],
+      "websiteUrl": "https://www.qlik.com"
+    },
+    {
+      "id": "p-sas",
+      "name": "SAS",
+      "category": "Data and Analytics",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Advanced analytics, risk intelligence, and AML/fraud modeling platforms.",
+      "relatedSolutions": [
+        "banking-financial-technology",
+        "enterprise-software"
+      ],
+      "relatedIndustries": [
+        "banking-financial-services",
+        "government-public-sector"
+      ],
+      "websiteUrl": "https://www.sas.com"
+    },
+    {
+      "id": "p-vertiv",
+      "name": "Vertiv",
+      "category": "Power and Data Center",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Critical data center power, UPS, thermal management, and racks.",
+      "relatedSolutions": [
+        "data-center-solutions"
+      ],
+      "relatedIndustries": [
+        "banking-financial-services",
+        "telecom-utilities"
+      ],
+      "websiteUrl": "https://www.vertiv.com"
+    },
+    {
+      "id": "p-eaton",
+      "name": "Eaton",
+      "category": "Power and Data Center",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Enterprise UPS and intelligent power distribution hardware.",
+      "relatedSolutions": [
+        "data-center-solutions"
+      ],
+      "relatedIndustries": [
+        "banking-financial-services",
+        "healthcare"
+      ],
+      "websiteUrl": "https://www.eaton.com"
+    },
+    {
+      "id": "p-iewatt",
+      "name": "IEWATT",
+      "category": "Power and Data Center",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Power protection and backup power infrastructure.",
+      "relatedSolutions": [
+        "data-center-solutions"
+      ],
+      "relatedIndustries": [
+        "smes-enterprises",
+        "education"
+      ],
+      "websiteUrl": "https://altacomputec.com"
+    },
+    {
+      "id": "p-diebold",
+      "name": "Diebold Nixdorf",
+      "category": "Financial Technology",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "ATM self-service hardware, branch automation, and banking channel software.",
+      "relatedSolutions": [
+        "banking-financial-technology"
+      ],
+      "relatedIndustries": [
+        "banking-financial-services"
+      ],
+      "websiteUrl": "https://www.dieboldnixdorf.com"
+    },
+    {
+      "id": "p-cashpilot",
+      "name": "Cashpilot",
+      "category": "Financial Technology",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "ATM cash management and demand forecasting technology.",
+      "relatedSolutions": [
+        "banking-financial-technology"
+      ],
+      "relatedIndustries": [
+        "banking-financial-services"
+      ],
+      "websiteUrl": "https://altacomputec.com"
+    },
+    {
+      "id": "p-backbase",
+      "name": "Backbase",
+      "category": "Financial Technology",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Engagement banking platform modernizing digital customer journeys.",
+      "relatedSolutions": [
+        "banking-financial-technology"
+      ],
+      "relatedIndustries": [
+        "banking-financial-services"
+      ],
+      "websiteUrl": "https://www.backbase.com"
+    },
+    {
+      "id": "p-bpc",
+      "name": "BPC",
+      "category": "Financial Technology",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Payment switching, card management, and transaction processing solutions.",
+      "relatedSolutions": [
+        "banking-financial-technology"
+      ],
+      "relatedIndustries": [
+        "banking-financial-services"
+      ],
+      "websiteUrl": "https://www.bpcbt.com"
+    },
+    {
+      "id": "p-smart",
+      "name": "Smart",
+      "category": "Financial Technology",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Financial services and transaction ecosystem technology.",
+      "relatedSolutions": [
+        "banking-financial-technology"
+      ],
+      "relatedIndustries": [
+        "banking-financial-services"
+      ],
+      "websiteUrl": "https://altacomputec.com"
+    },
+    {
+      "id": "p-sharp",
+      "name": "SHARP",
+      "category": "Workplace and Collaboration",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Enterprise document systems, multifunction printers, and smart displays.",
+      "relatedSolutions": [
+        "digital-workplace-collaboration"
+      ],
+      "relatedIndustries": [
+        "smes-enterprises",
+        "education"
+      ],
+      "websiteUrl": "https://global.sharp"
+    },
+    {
+      "id": "p-jabra",
+      "name": "Jabra",
+      "category": "Workplace and Collaboration",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Enterprise audio and video conferencing hardware.",
+      "relatedSolutions": [
+        "digital-workplace-collaboration"
+      ],
+      "relatedIndustries": [
+        "smes-enterprises",
+        "ngos-development"
+      ],
+      "websiteUrl": "https://www.jabra.com"
+    },
+    {
+      "id": "p-poly",
+      "name": "Poly",
+      "category": "Workplace and Collaboration",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Room-scale conference cameras, speakerphones, and collaboration devices.",
+      "relatedSolutions": [
+        "digital-workplace-collaboration"
+      ],
+      "relatedIndustries": [
+        "government-public-sector",
+        "banking-financial-services"
+      ],
+      "websiteUrl": "https://www.hp.com/poly"
+    },
+    {
+      "id": "p-epson",
+      "name": "Epson",
+      "category": "Workplace and Collaboration",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Enterprise printing, document scanning, and visual projection systems.",
+      "relatedSolutions": [
+        "digital-workplace-collaboration"
+      ],
+      "relatedIndustries": [
+        "education",
+        "banking-financial-services"
+      ],
+      "websiteUrl": "https://www.epson.com"
+    },
+    {
+      "id": "p-zebra",
+      "name": "Zebra",
+      "category": "Workplace and Collaboration",
+      "relationshipStatus": "Published Vendor Ecosystem",
+      "governance": "B",
+      "description": "Enterprise card printing, barcode, and operational capture hardware.",
+      "relatedSolutions": [
+        "digital-workplace-collaboration",
+        "banking-financial-technology"
+      ],
+      "relatedIndustries": [
+        "banking-financial-services",
+        "healthcare"
+      ],
+      "websiteUrl": "https://www.zebra.com"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-oracle-banking",
+      "slug": "multi-bank-oracle-database-foundation",
+      "title": "Enterprise Oracle Database Foundation Across Ethiopian Commercial Banks",
+      "industry": "Banking & Financial Services",
+      "solutionCategory": "Banking & Financial Technology",
+      "technologies": [
+        "Oracle Database",
+        "Enterprise Servers",
+        "SAN Storage",
+        "High Availability"
+      ],
+      "year": "Ongoing (Documented 2026)",
+      "projectType": "Implementation",
+      "clientDisclosure": "10+ Ethiopian Commercial Banks (Names withheld pending individual client disclosure approval)",
+      "challenge": "Commercial banks expanding branch and digital transaction volumes require high-availability database platforms with zero-tolerance recovery and dependable local engineering support.",
+      "altaRole": "Prime Oracle Database partner delivering database architecture, infrastructure integration, high-availability clustering, licensing advisory, and SLA-backed support.",
+      "architectureSummary": "Redundant enterprise compute and SAN storage tiers running Oracle Database environments engineered for continuous transactional integrity and disaster recovery.",
+      "processSteps": [
+        "Workload sizing and database performance baseline",
+        "High-availability compute and storage architecture design",
+        "Controlled migration, failover validation, and DBA knowledge transfer",
+        "Ongoing preventive maintenance and SLA operational support"
+      ],
+      "outcome": "Established a governed, reliable banking data foundation across 10+ institutions—creating the trusted base upon which analytics, AML, and Oracle AI capabilities can be evaluated.",
+      "lessonsLearned": "Sustained operational stability depends equally on architecture design and ongoing local DBA/engineering capability transfer.",
+      "governance": "A",
+      "status": "Published"
+    },
+    {
+      "id": "proj-banking-python-academy",
+      "slug": "applied-data-science-python-banking-training",
+      "title": "Enterprise Technical Training & Applied Data Science with Python for Banking",
+      "industry": "Banking & Financial Services",
+      "solutionCategory": "Consultancy & Advisory",
+      "technologies": [
+        "Python",
+        "Applied Data Science",
+        "Banking Analytics",
+        "Curriculum Delivery"
+      ],
+      "year": "2025–2026",
+      "projectType": "Training & Enablement",
+      "clientDisclosure": "Banking sector technical cohorts (Institutional names subject to client disclosure policy)",
+      "challenge": "Financial institutions adopting modern analytics need internal teams able to prepare data, validate models, and interpret outputs without perpetual external dependency.",
+      "altaRole": "Designed and delivered hands-on enterprise technical training and applied data science with Python tailored specifically for banking datasets and analytical workflows.",
+      "architectureSummary": "Structured cohort curriculum connecting core banking data structures, Python data engineering, exploratory risk analytics, and governance practices.",
+      "processSteps": [
+        "Role-based skills baseline assessment with banking IT and analytics leaders",
+        "Hands-on Python & banking data manipulation workshops",
+        "Applied case labs covering customer analytics and anomaly detection",
+        "Transition pathway into ALTA AI Academy certification tracks"
+      ],
+      "outcome": "Demonstrated ALTA’s commitment to building local institutional capability rather than vendor dependency—forming the direct foundation for the ALTA AI Academy.",
+      "lessonsLearned": "Embedding domain-authentic banking scenarios drives immediate adoption among risk, BI, and IT teams.",
+      "governance": "A",
+      "status": "Published"
+    },
+    {
+      "id": "proj-sovereign-ai-blueprint",
+      "slug": "sovereign-enterprise-ai-reference-blueprint",
+      "title": "Sovereign Enterprise AI & 90-Day Data Readiness Reference Blueprint",
+      "industry": "Government & Public Institutions",
+      "solutionCategory": "ALTA AI & Digital Transformation",
+      "technologies": [
+        "Dell AI Factory-Aligned Compute",
+        "Private RAG",
+        "Data Governance",
+        "Access Controls"
+      ],
+      "year": "2026–2027",
+      "projectType": "Architecture Blueprint",
+      "clientDisclosure": "Proposed reference architecture prepared for GITEX Dubai 2026 partner & customer briefings",
+      "challenge": "Regulated institutions want the productivity of enterprise RAG and document intelligence without exposing sensitive citizen or financial data outside institutional or national boundaries.",
+      "altaRole": "Architected a phased reference blueprint pairing a 90-Day Data Readiness Sprint with customer-controlled compute and human-oversight controls.",
+      "architectureSummary": "Five-layer stack: Infrastructure → Data & Governance → Enterprise Platforms → AI Solutions & Agents → ALTA AI Academy.",
+      "processSteps": [
+        "Phase 1–2: 90-Day Data Readiness Sprint (maturity, quality, catalog, governance)",
+        "Phase 3: Workload placement (Oracle AI vs. Dell sovereign compute)",
+        "Phase 4: Scoped pilot for private RAG or document intelligence",
+        "Phase 5: Managed AI operations & local role-based certification"
+      ],
+      "outcome": "Provides executives and technology partners with a risk-disciplined, investment-staged pathway from existing ICT assets to sovereign AI.",
+      "lessonsLearned": "Data readiness and governance must precede model selection to avoid costly stalled pilots.",
+      "governance": "C",
+      "status": "Published"
+    }
+  ],
+  "articles": [
+    {
+      "id": "art-gitex-2026",
+      "slug": "alta-computec-gitex-dubai-2026-partner-profile",
+      "title": "ALTA Computec Presents GITEX Dubai 2026 Partner Profile: From Trusted Infrastructure to Intelligent Business",
+      "kind": "News & Events",
+      "topic": "GITEX Dubai 2026",
+      "publishedDate": "2026-10-12",
+      "readTime": "4 min read",
+      "author": "ALTA Computec Editorial Team",
+      "summary": "At GITEX Dubai 2026, ALTA Computec introduces its integrated proposition connecting three decades of Ethiopian systems integration with the phased ALTA AI transformation unit.",
+      "body": [
+        "ALTA Computec PLC is engaging international technology manufacturers, regional cloud ecosystems, and institutional partners at GITEX Dubai 2026 with a clear strategic thesis: enterprise AI in Ethiopia succeeds when built atop trusted infrastructure, governed data, and local delivery capability.",
+        "Rather than treating artificial intelligence as a detached software experiment, ALTA AI extends the company’s established banking, Oracle Database, Dell infrastructure, and data center foundation across four focused wings: Oracle AI for Financial Services, Dell Sovereign AI Infrastructure, Models and Agentic Systems, and the ALTA AI Academy.",
+        "Underneath all four wings sits a 90-Day Data Readiness Sprint—ensuring institutions assess data maturity, strengthen governance, and establish a costed business case before building models."
+      ],
+      "governance": "A",
+      "status": "Published"
+    },
+    {
+      "id": "art-data-before-models",
+      "slug": "data-before-models-90-day-readiness-sprint",
+      "title": "Data Before Models: Why a 90-Day Data Readiness Sprint Precedes Every AI Deployment",
+      "kind": "Thought Leadership",
+      "topic": "Data Engineering & AI Readiness",
+      "publishedDate": "2026-09-20",
+      "readTime": "5 min read",
+      "author": "ALTA AI Architecture Practice",
+      "summary": "Enterprise AI pilots stall when organizations deploy models on fragmented, ungoverned data. Here is how ALTA structures a staged 90-day readiness assessment.",
+      "body": [
+        "Across banking, government, and enterprise sectors, leadership interest in generative AI and predictive analytics has outpaced underlying data hygiene. Deploying retrieval assistants or agents over duplicate records and unclear access rules creates operational risk rather than productivity.",
+        "ALTA’s proposed 90-Day Data Readiness Sprint resolves this gap across five structured phases: Discovery and Assessment, Data Landscape and Quality Assessment, Governance and Architecture, AI Opportunity Prioritization, and a Costed Roadmap and Business Case.",
+        "By proving data readiness and business value first, institutions stage infrastructure and model investments strictly against validated demand."
+      ],
+      "governance": "C",
+      "status": "Published"
+    },
+    {
+      "id": "art-banking-ai-governance",
+      "slug": "sovereign-and-responsible-ai-for-ethiopian-banking",
+      "title": "Sovereign & Responsible AI in Banking: Separating Decision Support from Regulated Authorization",
+      "kind": "Thought Leadership",
+      "topic": "Banking Technology & Responsible AI",
+      "publishedDate": "2026-08-28",
+      "readTime": "4 min read",
+      "author": "ALTA Financial Technology Practice",
+      "summary": "How financial institutions running Oracle and on-premises infrastructure can adopt fraud analytics, KYC document intelligence, and private retrieval safely.",
+      "body": [
+        "Financial institutions hold high-value transactional and customer records where residency, auditability, and human accountability are non-negotiable.",
+        "ALTA applies a practical workload placement principle: utilize Oracle AI capabilities where banking workloads and data already reside in Oracle environments, and evaluate customer-controlled Dell AI infrastructure for multi-source, private language and retrieval workloads.",
+        "In every workflow—whether AML alerting, KYC verification, or trade-finance document processing—AI operates strictly as a governed decision-support layer under explicit human authorization."
+      ],
+      "governance": "C",
+      "status": "Published"
+    },
+    {
+      "id": "art-cyber-resilience",
+      "slug": "cybersecurity-awareness-and-segmented-resilience",
+      "title": "Cybersecurity Awareness & Layered Infrastructure Resilience for Ethiopian Institutions",
+      "kind": "Cybersecurity Awareness",
+      "topic": "Cybersecurity & Resilience",
+      "publishedDate": "2026-07-15",
+      "readTime": "4 min read",
+      "author": "ALTA Networking & Security Practice",
+      "summary": "Practical architectural segmentation, endpoint hygiene, immutable backups, and continuous staff awareness form the bedrock of institutional cyber resilience.",
+      "body": [
+        "No single security appliance guarantees immunity from modern threats. Effective institutional defense combines segmented LAN/WAN architecture, next-generation firewall inspection, managed endpoint protection, immutable backup recovery, and disciplined staff security awareness.",
+        "ALTA’s cybersecurity awareness initiatives—carried forward from our core corporate knowledge base—help organizations align technical controls with everyday operational vigilance."
+      ],
+      "governance": "A",
+      "status": "Published"
+    }
+  ],
+  "leadership": [
+    {
+      "id": "lead-exec-1",
+      "name": "Executive Leadership Profile Slot 01",
+      "roleTitle": "Managing Director / Chief Executive Officer",
+      "responsibility": "Corporate Strategy, Institutional Relationships & Governance",
+      "biography": "CMS-managed executive profile reserved for approved corporate biography, credentials, and official portrait upon final communications sign-off.",
+      "linkedinUrl": "https://www.linkedin.com",
+      "approvalStatus": "Pending Official Profile"
+    },
+    {
+      "id": "lead-exec-2",
+      "name": "Executive Leadership Profile Slot 02",
+      "roleTitle": "Director of Enterprise Infrastructure & Systems Integration",
+      "responsibility": "Data Centers, Compute, Networking, Cybersecurity & SLA Operations",
+      "biography": "CMS-managed executive profile reserved for approved technical leadership biography and certifications.",
+      "linkedinUrl": "https://www.linkedin.com",
+      "approvalStatus": "Pending Official Profile"
+    },
+    {
+      "id": "lead-exec-3",
+      "name": "Executive Leadership Profile Slot 03",
+      "roleTitle": "Head of Banking Solutions & Oracle Practice",
+      "responsibility": "Core Banking, Payments, ATM Operations & Financial Sector Delivery",
+      "biography": "CMS-managed executive profile reserved for approved banking technology leadership biography.",
+      "linkedinUrl": "https://www.linkedin.com",
+      "approvalStatus": "Pending Official Profile"
+    },
+    {
+      "id": "lead-exec-4",
+      "name": "Executive Leadership Profile Slot 04",
+      "roleTitle": "Lead, ALTA AI & Capability Development",
+      "responsibility": "Data Readiness, Sovereign AI Architecture & ALTA AI Academy",
+      "biography": "CMS-managed executive profile reserved for approved AI & digital transformation leadership biography.",
+      "linkedinUrl": "https://www.linkedin.com",
+      "approvalStatus": "Pending Official Profile"
+    }
+  ],
+  "careers": [
+    {
+      "id": "car-1",
+      "title": "Enterprise Infrastructure & Virtualization Engineer",
+      "department": "Enterprise Infrastructure & Data Centers",
+      "location": "Addis Ababa, Ethiopia",
+      "employmentType": "Full-Time · Onsite / Client Sites",
+      "summary": "Lead installation, virtualization, SAN/NAS storage configuration, and SLA preventive maintenance for banking and enterprise environments.",
+      "requirements": [
+        "Proven hands-on experience with enterprise servers, SAN storage, and hypervisors",
+        "Strong troubleshooting discipline and client-site professionalism",
+        "Experience coordinating OEM warranty and lifecycle documentation"
+      ],
+      "status": "Open"
+    },
+    {
+      "id": "car-2",
+      "title": "Senior Oracle Database Specialist",
+      "department": "Banking & Enterprise Software",
+      "location": "Addis Ababa, Ethiopia",
+      "employmentType": "Full-Time",
+      "summary": "Architect, tune, migrate, and support high-availability Oracle Database environments for commercial banks and large institutions.",
+      "requirements": [
+        "Deep operational mastery of Oracle Database high availability, backup/recovery, and tuning",
+        "Experience in financial-sector or mission-critical transactional systems",
+        "Commitment to structured knowledge transfer with client DBA teams"
+      ],
+      "status": "Open"
+    },
+    {
+      "id": "car-3",
+      "title": "Data Engineer & Applied AI Specialist",
+      "department": "ALTA AI & Digital Transformation",
+      "location": "Addis Ababa, Ethiopia",
+      "employmentType": "Full-Time · Talent Pipeline",
+      "summary": "Support 90-Day Data Readiness Sprints, governed data pipelines, Python banking analytics, and enterprise RAG/agentic prototypes.",
+      "requirements": [
+        "Strong Python, SQL, and data modeling or ETL engineering experience",
+        "Understanding of data governance, access controls, and retrieval architectures",
+        "Passion for building local technical capability and client training"
+      ],
+      "status": "Pipeline"
+    }
+  ],
+  "leads": [
+    {
+      "id": "lead-seed-1",
+      "referenceCode": "ALTA-2026-1001",
+      "leadType": "GITEX 2026 Meeting",
+      "fullName": "Sample Partner Inquiry (Demo Record)",
+      "organization": "Regional Cloud & Compute Alliance",
+      "jobTitle": "Director of Strategic Alliances",
+      "country": "United Arab Emirates",
+      "email": "alliances@example.org",
+      "phone": "+971 50 000 0000",
+      "industry": "Technology Partner / OEM",
+      "interestArea": "Sovereign AI and data platform collaboration",
+      "meetingPreference": "GITEX Dubai Executive Briefing — Day 2 Morning",
+      "message": "Exploring joint sovereign AI infrastructure and banking data readiness pilots in East Africa.",
+      "consentAccepted": true,
+      "status": "Scheduled",
+      "createdAt": "2026-11-28T09:30:00.000Z"
+    }
+  ],
+  "analytics": [
+    {
+      "id": "evt-1796222885500-rtq",
+      "eventType": "page_view",
+      "label": "ALTA AI & Digital Transformation — Sovereign & Enterprise AI",
+      "path": "/ai-transformation",
+      "timestamp": "2026-12-02T14:48:05.500Z"
+    },
+    {
+      "id": "evt-1796222776172-roh",
+      "eventType": "page_view",
+      "label": "Enterprise Solutions Catalogue — ALTA Computec PLC",
+      "path": "/solutions/enterprise-infrastructure",
+      "timestamp": "2026-12-02T14:46:16.172Z"
+    },
+    {
+      "id": "evt-1796203695631-rnd",
+      "eventType": "page_view",
+      "label": "Industry Solutions — ALTA Computec PLC",
+      "path": "/industries/banking-financial-services",
+      "timestamp": "2026-12-02T09:28:15.631Z"
+    },
+    {
+      "id": "evt-1",
+      "eventType": "page_view",
+      "label": "Home Experience",
+      "path": "/",
+      "timestamp": "2026-11-29T10:00:00.000Z"
+    },
+    {
+      "id": "evt-2",
+      "eventType": "pdf_download",
+      "label": "ALTA Computec Digital Profile OnePager (v1.0)",
+      "path": "/gitex-2026",
+      "timestamp": "2026-11-29T10:14:00.000Z"
+    },
+    {
+      "id": "evt-3",
+      "eventType": "form_conversion",
+      "label": "GITEX 2026 Meeting Request",
+      "path": "/gitex-2026",
+      "timestamp": "2026-11-29T10:25:00.000Z"
+    }
+  ],
+  "migrationInventory": [
+    {
+      "originalUrl": "https://altacomputec.com/",
+      "originalTitle": "Home — ALTA Computec PLC",
+      "contentSummary": "Company introduction, published indicators (1994, 640+, 470+, 130+), core services, partner names.",
+      "newDestination": "/",
+      "migrationStatus": "Migrated",
+      "redirectRule": "Direct canonical root /",
+      "reviewStatus": "Approved"
+    },
+    {
+      "originalUrl": "https://altacomputec.com/about",
+      "originalTitle": "About Us",
+      "contentSummary": "Corporate overview, 30+ years ICT delivery history, Addis Ababa HQ details.",
+      "newDestination": "/about",
+      "migrationStatus": "Migrated",
+      "redirectRule": "301 /about-us -> /about",
+      "reviewStatus": "Approved"
+    },
+    {
+      "originalUrl": "https://altacomputec.com/servers",
+      "originalTitle": "Servers & Compute",
+      "contentSummary": "Enterprise servers, rack/blade compute, virtualization integration.",
+      "newDestination": "/solutions/enterprise-infrastructure",
+      "migrationStatus": "Consolidated",
+      "redirectRule": "301 /servers -> /solutions/enterprise-infrastructure",
+      "reviewStatus": "Approved"
+    },
+    {
+      "originalUrl": "https://altacomputec.com/storage",
+      "originalTitle": "Enterprise Storage",
+      "contentSummary": "SAN, NAS, backup, and enterprise storage systems.",
+      "newDestination": "/solutions/enterprise-infrastructure",
+      "migrationStatus": "Consolidated",
+      "redirectRule": "301 /storage -> /solutions/enterprise-infrastructure",
+      "reviewStatus": "Approved"
+    },
+    {
+      "originalUrl": "https://altacomputec.com/data-center",
+      "originalTitle": "Data Center Solutions",
+      "contentSummary": "Data center power, UPS, cooling, racks, cabling, and DR.",
+      "newDestination": "/solutions/data-center-solutions",
+      "migrationStatus": "Migrated",
+      "redirectRule": "301 /data-center -> /solutions/data-center-solutions",
+      "reviewStatus": "Approved"
+    },
+    {
+      "originalUrl": "https://altacomputec.com/software",
+      "originalTitle": "Software & Enterprise Applications",
+      "contentSummary": "Oracle Database, Microsoft, BI, licensing, and banking platforms.",
+      "newDestination": "/solutions/enterprise-software",
+      "migrationStatus": "Migrated",
+      "redirectRule": "301 /software -> /solutions/enterprise-software",
+      "reviewStatus": "Approved"
+    },
+    {
+      "originalUrl": "https://altacomputec.com/technical-support",
+      "originalTitle": "Technical Support",
+      "contentSummary": "Installation, preventive maintenance, onsite/remote SLA, warranty coordination.",
+      "newDestination": "/solutions/technical-support-managed-services",
+      "migrationStatus": "Migrated",
+      "redirectRule": "301 /technical-support -> /solutions/technical-support-managed-services",
+      "reviewStatus": "Approved"
+    },
+    {
+      "originalUrl": "https://altacomputec.com/consultancy",
+      "originalTitle": "Consultancy Services",
+      "contentSummary": "IT assessment, architecture design, procurement advisory.",
+      "newDestination": "/solutions/consultancy-advisory",
+      "migrationStatus": "Migrated",
+      "redirectRule": "301 /consultancy -> /solutions/consultancy-advisory",
+      "reviewStatus": "Approved"
+    },
+    {
+      "originalUrl": "https://altacomputec.com/other-solutions",
+      "originalTitle": "Other Solutions & Workplace",
+      "contentSummary": "Printing, scanning, smart displays, signage, AV collaboration.",
+      "newDestination": "/solutions/digital-workplace-collaboration",
+      "migrationStatus": "Consolidated",
+      "redirectRule": "301 /other-solutions -> /solutions/digital-workplace-collaboration",
+      "reviewStatus": "Approved"
+    },
+    {
+      "originalUrl": "https://altacomputec.com/projects",
+      "originalTitle": "Projects",
+      "contentSummary": "Published project portfolio & institutional engagements (verification ongoing).",
+      "newDestination": "/projects",
+      "migrationStatus": "Confirmation Pending",
+      "redirectRule": "Direct canonical /projects",
+      "reviewStatus": "Pending Internal Review"
+    },
+    {
+      "originalUrl": "https://altacomputec.com/blog",
+      "originalTitle": "Blog & Company News",
+      "contentSummary": "Corporate updates, events, training, and technology perspectives.",
+      "newDestination": "/insights",
+      "migrationStatus": "Migrated",
+      "redirectRule": "301 /blog -> /insights",
+      "reviewStatus": "Approved"
+    },
+    {
+      "originalUrl": "https://altacomputec.com/cybersecurity-awareness",
+      "originalTitle": "Cybersecurity Awareness",
+      "contentSummary": "Institutional cyber hygiene and security awareness advisories.",
+      "newDestination": "/insights",
+      "migrationStatus": "Consolidated",
+      "redirectRule": "301 /cybersecurity-awareness -> /insights",
+      "reviewStatus": "Approved"
+    },
+    {
+      "originalUrl": "https://altacomputec.com/privacy-policy",
+      "originalTitle": "Privacy Policy & Terms",
+      "contentSummary": "Existing legal notices queued for Ethiopian & international data protection review.",
+      "newDestination": "/privacy",
+      "migrationStatus": "Confirmation Pending",
+      "redirectRule": "301 /privacy-policy -> /privacy",
+      "reviewStatus": "Pending Internal Review"
+    }
+  ],
+  "auditLog": [
+    {
+      "id": "aud-1",
+      "actorRole": "Super Administrator",
+      "action": "Initialized corporate knowledge base from GITEX Dubai 2026 Digital Profiles v1.0",
+      "target": "System Seed",
+      "timestamp": "2026-11-28T08:00:00.000Z"
+    }
+  ]
+}

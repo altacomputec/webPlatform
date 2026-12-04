@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="384" viewBox="0 0 640 384" fill="none">
+  <defs>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="640" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071B33"/>
+      <stop offset="65%" stop-color="#102D4D"/>
+      <stop offset="100%" stop-color="#0874B4"/>
+    </linearGradient>
+    <linearGradient id="gLight" x1="0" y1="0" x2="640" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3F7FA"/>
+      <stop offset="100%" stop-color="#DCE8EF"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0874B4" stroke-opacity="0.1" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="384" fill="url(#gLight)"/>
+  <rect width="640" height="384" fill="url(#grid)"/>
+  
+    <rect x="88" y="64" width="464" height="256" rx="14" fill="#FFFFFF" stroke="#0874B4" stroke-width="2"/>
+    <rect x="118" y="96" width="220" height="192" rx="10" fill="#0874B4"/>
+    <text x="228" y="198" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="18" font-weight="700">ALTA NEWS</text>
+    <rect x="364" y="96" width="158" height="20" rx="4" fill="#071B33"/>
+    <rect x="364" y="132" width="140" height="12" rx="3" fill="#DCE8EF"/>
+    <rect x="364" y="156" width="150" height="12" rx="3" fill="#DCE8EF"/>
+    <rect x="364" y="202" width="158" height="86" rx="10" fill="#F3F7FA" stroke="#93C579" stroke-width="2"/>
+  
+</svg>
