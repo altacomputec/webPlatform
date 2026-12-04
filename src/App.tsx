@@ -3,6 +3,7 @@ import { AskAiWidget } from './components/AskAiWidget';
 import { Footer } from './components/Footer';
 import { LeadModal } from './components/LeadModal';
 import { Navbar } from './components/Navbar';
+import { PartnersMarquee } from './components/PartnersMarquee';
 import { SiteProvider, useSite } from './context/SiteContext';
 import { AboutPage } from './pages/AboutPage';
 import { AdminCmsPage } from './pages/AdminCmsPage';
@@ -53,6 +54,7 @@ export default function App() {
         <main className="flex-1">
           <RouteViewport />
         </main>
+        <PartnersMarquee />
         <Footer />
         <LeadModal />
         <AskAiWidget />
